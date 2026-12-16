@@ -347,6 +347,14 @@
   ],
   "denver": [
     {
+      "id": "us-ad3e6153df7f907",
+      "license": "https://www.bts.gov/national-transit-map",
+      "notice": "Transit data provided by the Regional Transportation District (RTD).",
+      "operator": "Denver Regional Transportation District",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22",
+      "terms": "https://www.rtd-denver.com/business-center/open-spatial-data/gtfs-license-agreement"
+    },
+    {
       "id": "us-f9e652320d5c888",
       "license": "https://www.bts.gov/national-transit-map",
       "notice": "Transit data provided by the Regional Transportation District (RTD).",
@@ -771,12 +779,6 @@
       "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
       "operator": "北九州市 · 小倉南区合馬・道原地区",
       "source": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru"
-    },
-    {
-      "id": "jp-6ab410de39259b4e7f",
-      "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-      "operator": "北九州市 · 八幡西区木屋瀬・楠橋・星ヶ丘地区",
-      "source": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/koyanose-kusubashi-hoshigaoka"
     },
     {
       "id": "jp-546a7191defd7f88bf",
@@ -1472,12 +1474,6 @@
       "id": "us-ece76906564fdc5",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "St. Bernard Parish",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
-    },
-    {
-      "id": "us-b864b849446074d",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "Jefferson Parish",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     }
   ],
@@ -2334,6 +2330,12 @@
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     },
     {
+      "id": "us-b5cbbb613cd1ec2",
+      "license": "https://www.bts.gov/national-transit-map",
+      "operator": "Municipality of Cidra",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
+    },
+    {
       "id": "us-c3d453d1e433d71",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Municipality of Humacao",
@@ -2900,12 +2902,6 @@
       "id": "us-4f2d306a9ce19b6",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Fairfax County, VA",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
-    },
-    {
-      "id": "us-8aacc4de55df368",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "University of Maryland, College Park",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     }
   ],

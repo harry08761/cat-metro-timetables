@@ -9,106 +9,106 @@ Dates are local to the transit city. The end date is the last included dated ser
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
 | aberdeen | 164 | 2,836 | 20270306 |
-| albuquerque | 32 | 1,850 | 20270307 |
-| atlanta | 101 | 8,435 | 20270307 |
+| albuquerque | 29 | 1,846 | 20270317 |
+| atlanta | 101 | 8,413 | 20270317 |
 | austin | 69 | 2,329 | 20270109 |
-| baltimore | 123 | 5,493 | 20270307 |
-| belfast | 264 | 4,589 | 20270306 |
-| birmingham | 420 | 9,247 | 20270306 |
+| baltimore | 123 | 5,495 | 20270317 |
+| belfast | 259 | 4,524 | 20270316 |
+| birmingham | 419 | 9,201 | 20270316 |
 | blackpool | 36 | 1,725 | 20270306 |
-| boston | 252 | 8,904 | 20270307 |
+| boston | 248 | 8,864 | 20270317 |
 | bournemouth | 90 | 2,679 | 20270306 |
 | brighton | 92 | 2,837 | 20270306 |
 | bristol | 133 | 3,501 | 20270306 |
 | buffalo | 54 | 3,626 | 20270227 |
 | cambridge | 59 | 1,849 | 20270306 |
 | cardiff | 111 | 3,005 | 20270306 |
-| charlotte | 62 | 2,851 | 20270131 |
-| chiba | 2 | 62 | 20270307 |
-| chicago | 226 | 20,516 | 20270307 |
-| cincinnati | 81 | 4,436 | 20270307 |
-| cleveland | 53 | 6,144 | 20270307 |
+| charlotte | 62 | 2,852 | 20270131 |
+| chiba | 2 | 62 | 20270317 |
+| chicago | 226 | 20,516 | 20270317 |
+| cincinnati | 81 | 4,438 | 20270317 |
+| cleveland | 53 | 6,144 | 20270313 |
 | coventry | 133 | 2,739 | 20270306 |
-| dallas | 93 | 7,051 | 20270305 |
-| denver | 76 | 5,071 | 20270102 |
+| dallas | 93 | 7,054 | 20270317 |
+| denver | 157 | 10,100 | 20270317 |
 | derby | 89 | 3,212 | 20270306 |
-| detroit | 165 | 10,539 | 20270307 |
+| detroit | 165 | 10,539 | 20270317 |
 | dundee | 154 | 2,419 | 20270306 |
 | edinburgh | 175 | 5,110 | 20270306 |
-| elPaso | 46 | 2,194 | 20270307 |
-| fortLauderdale | 125 | 10,530 | 20270307 |
+| elPaso | 46 | 2,194 | 20270317 |
+| fortLauderdale | 125 | 10,530 | 20270317 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270307 |
+| fukuoka | 35 | 966 | 20270317 |
 | glasgow | 248 | 8,194 | 20270306 |
-| hamamatsu | 88 | 1,209 | 20270307 |
-| hiroshima | 382 | 6,971 | 20270307 |
-| honolulu | 117 | 3,818 | 20270306 |
-| houston | 149 | 8,761 | 20270305 |
+| hamamatsu | 88 | 1,209 | 20270317 |
+| hiroshima | 382 | 6,971 | 20270317 |
+| honolulu | 117 | 3,807 | 20270306 |
+| houston | 149 | 8,761 | 20270317 |
 | hull | 127 | 2,462 | 20270306 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270307 |
-| kitakyushu | 56 | 1,148 | 20270307 |
-| kobe | 51 | 806 | 20270307 |
-| kumamoto | 719 | 3,750 | 20270307 |
-| kyoto | 5 | 47 | 20270307 |
-| lasVegas | 39 | 3,769 | 20270307 |
-| leeds | 314 | 10,649 | 20270306 |
+| kawasaki | 48 | 918 | 20270317 |
+| kitakyushu | 55 | 1,106 | 20270317 |
+| kobe | 51 | 806 | 20270317 |
+| kumamoto | 719 | 3,750 | 20270317 |
+| kyoto | 5 | 47 | 20270317 |
+| lasVegas | 39 | 3,769 | 20270317 |
+| leeds | 317 | 10,620 | 20270316 |
 | leicester | 119 | 3,473 | 20270306 |
-| liverpool | 233 | 5,215 | 20270306 |
-| london | 1,261 | 28,557 | 20270306 |
-| losAngeles | 453 | 28,495 | 20270307 |
-| manchester | 326 | 8,452 | 20270306 |
-| miami | 144 | 8,909 | 20270307 |
+| liverpool | 249 | 5,188 | 20270316 |
+| london | 1,338 | 28,295 | 20270316 |
+| losAngeles | 455 | 28,505 | 20270317 |
+| manchester | 314 | 8,403 | 20270316 |
+| miami | 144 | 8,909 | 20270317 |
 | miltonKeynes | 87 | 1,689 | 20270306 |
-| milwaukee | 59 | 4,072 | 20270306 |
-| minneapolis | 151 | 8,873 | 20270122 |
-| nagoya | 112 | 2,256 | 20270307 |
-| naha | 77 | 1,410 | 20270307 |
-| nashville | 38 | 1,758 | 20270201 |
-| newOrleans | 42 | 3,001 | 20270307 |
-| newYork | 853 | 28,868 | 20270307 |
-| newark | 834 | 27,865 | 20270307 |
-| newcastle | 277 | 5,657 | 20270306 |
-| niigata | 17 | 501 | 20270307 |
-| norfolk | 68 | 2,802 | 20270307 |
+| milwaukee | 59 | 4,057 | 20270317 |
+| minneapolis | 150 | 8,873 | 20270129 |
+| nagoya | 105 | 2,256 | 20270317 |
+| naha | 77 | 1,410 | 20270317 |
+| nashville | 40 | 1,767 | 20270317 |
+| newOrleans | 29 | 1,890 | 20270317 |
+| newYork | 853 | 28,868 | 20270317 |
+| newark | 834 | 27,865 | 20270317 |
+| newcastle | 280 | 5,705 | 20270316 |
+| niigata | 17 | 501 | 20270317 |
+| norfolk | 68 | 2,802 | 20270317 |
 | norwich | 120 | 2,837 | 20270306 |
 | nottingham | 179 | 4,655 | 20270306 |
-| okayama | 325 | 2,771 | 20270307 |
-| oklahomaCity | 47 | 1,701 | 20270307 |
-| orlando | 62 | 3,645 | 20270307 |
-| osaka | 16 | 212 | 20270307 |
+| okayama | 329 | 2,784 | 20270317 |
+| oklahomaCity | 48 | 1,727 | 20270317 |
+| orlando | 60 | 3,620 | 20270317 |
+| osaka | 16 | 212 | 20270317 |
 | oxford | 91 | 2,101 | 20270306 |
-| philadelphia | 177 | 14,272 | 20270307 |
+| philadelphia | 176 | 14,268 | 20270317 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 131 | 7,685 | 20270307 |
+| pittsburgh | 130 | 7,684 | 20270317 |
 | plymouth | 96 | 2,363 | 20270306 |
-| portland | 134 | 7,242 | 20270307 |
+| portland | 134 | 7,263 | 20270317 |
 | portsmouth | 42 | 1,624 | 20270306 |
-| providence | 75 | 3,998 | 20270307 |
+| providence | 75 | 3,998 | 20270317 |
 | reading | 85 | 2,242 | 20270306 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 139 | 3,669 | 20270307 |
-| sagamihara | 11 | 89 | 20270307 |
-| saitama | 19 | 706 | 20270307 |
-| saltLakeCity | 58 | 3,843 | 20270307 |
-| sanDiego | 111 | 4,803 | 20270130 |
-| sanFrancisco | 292 | 10,453 | 20270307 |
-| sanJose | 63 | 3,092 | 20270110 |
-| sanJuan | 76 | 2,467 | 20270307 |
-| sapporo | 213 | 4,304 | 20270307 |
-| seattle | 193 | 8,559 | 20270307 |
-| sendai | 354 | 2,404 | 20270307 |
+| sacramento | 138 | 3,668 | 20270317 |
+| sagamihara | 11 | 89 | 20270317 |
+| saitama | 19 | 706 | 20270317 |
+| saltLakeCity | 58 | 3,848 | 20270317 |
+| sanDiego | 111 | 4,801 | 20270130 |
+| sanFrancisco | 292 | 10,450 | 20270317 |
+| sanJose | 64 | 3,093 | 20270110 |
+| sanJuan | 77 | 2,481 | 20270317 |
+| sapporo | 212 | 4,291 | 20270317 |
+| seattle | 193 | 8,559 | 20270317 |
+| sendai | 354 | 2,404 | 20270317 |
 | sheffield | 213 | 6,395 | 20270306 |
-| shizuoka | 19 | 417 | 20270307 |
+| shizuoka | 19 | 417 | 20270317 |
 | southampton | 82 | 1,922 | 20270306 |
-| stLouis | 81 | 6,348 | 20270228 |
+| stLouis | 81 | 6,348 | 20270317 |
 | stokeOnTrent | 86 | 2,620 | 20270306 |
 | swansea | 109 | 3,375 | 20270306 |
-| tampa | 77 | 6,801 | 20270307 |
-| tokyo | 293 | 6,158 | 20270307 |
-| tucson | 59 | 2,505 | 20270306 |
-| washingtonDC | 448 | 19,572 | 20270307 |
-| yokohama | 13 | 85 | 20270307 |
+| tampa | 77 | 6,804 | 20270317 |
+| tokyo | 295 | 6,158 | 20270317 |
+| tucson | 59 | 2,505 | 20270317 |
+| washingtonDC | 432 | 19,261 | 20270317 |
+| yokohama | 13 | 85 | 20270317 |
 | york | 85 | 2,387 | 20270306 |
 
 ## Known gaps
@@ -255,6 +255,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 ### denver
 
 - Denver Regional Transportation District. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>). Transit data provided by the Regional Transportation District (RTD). [Operator terms](<https://www.rtd-denver.com/business-center/open-spatial-data/gtfs-license-agreement>).
+- Denver Regional Transportation District. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>). Transit data provided by the Regional Transportation District (RTD). [Operator terms](<https://www.rtd-denver.com/business-center/open-spatial-data/gtfs-license-agreement>).
 
 ### derby
 
@@ -368,7 +369,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - 北九州市 · 八幡東区大蔵地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/okura>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 八幡東区枝光地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/edamitsu>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 八幡東区田代・河内地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tashiro-kawachi>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
-- 北九州市 · 八幡西区木屋瀬・楠橋・星ヶ丘地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/koyanose-kusubashi-hoshigaoka>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 小倉南区合馬・道原地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 小倉南区東谷地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/higashitani>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 門司区恒見・喜多久地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tsunemi-kitaku>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
@@ -533,7 +533,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 ### newOrleans
 
-- Jefferson Parish. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - New Orleans Regional Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - St. Bernard Parish. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 
@@ -756,6 +755,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - Autonomous Municipality of Vega Alta. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of San Juan. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Municipality of Bayamon. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
+- Municipality of Cidra. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Municipality of Corozal. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Municipality of Dorado. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Municipality of Guaynabo. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
@@ -881,7 +881,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - Montgomery County, Maryland. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Potomac and Rappahannock Transportation Commission. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Prince George's County, Maryland. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
-- University of Maryland, College Park. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - University of Maryland, College Park. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Washington Metropolitan Area Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>). Scheduled bus service data provided by the Washington Metropolitan Area Transit Authority. Check WMATA for service changes. [Operator terms](<https://www.bts.gov/national-transit-map>).
 
