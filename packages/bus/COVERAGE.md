@@ -14,7 +14,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 | austin | 69 | 2,329 | 20270109 |
 | baltimore | 123 | 5,495 | 20270317 |
 | belfast | 259 | 4,524 | 20270316 |
-| birmingham | 419 | 9,201 | 20270316 |
+| birmingham | 416 | 9,193 | 20270316 |
 | blackpool | 36 | 1,725 | 20270306 |
 | boston | 248 | 8,864 | 20270317 |
 | bournemouth | 90 | 2,679 | 20270306 |
@@ -52,12 +52,12 @@ Dates are local to the transit city. The end date is the last included dated ser
 | kumamoto | 719 | 3,750 | 20270317 |
 | kyoto | 5 | 47 | 20270317 |
 | lasVegas | 39 | 3,769 | 20270317 |
-| leeds | 317 | 10,620 | 20270316 |
+| leeds | 316 | 10,607 | 20270316 |
 | leicester | 119 | 3,473 | 20270306 |
-| liverpool | 249 | 5,188 | 20270316 |
-| london | 1,338 | 28,295 | 20270316 |
+| liverpool | 249 | 5,311 | 20270316 |
+| london | 1,338 | 28,311 | 20270316 |
 | losAngeles | 455 | 28,505 | 20270317 |
-| manchester | 314 | 8,403 | 20270316 |
+| manchester | 312 | 8,397 | 20270316 |
 | miami | 144 | 8,909 | 20270317 |
 | miltonKeynes | 87 | 1,689 | 20270306 |
 | milwaukee | 59 | 4,057 | 20270317 |
@@ -68,7 +68,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 | newOrleans | 29 | 1,890 | 20270317 |
 | newYork | 853 | 28,868 | 20270317 |
 | newark | 834 | 27,865 | 20270317 |
-| newcastle | 280 | 5,705 | 20270316 |
+| newcastle | 279 | 5,706 | 20270316 |
 | niigata | 17 | 501 | 20270317 |
 | norfolk | 68 | 2,802 | 20270317 |
 | norwich | 120 | 2,837 | 20270306 |
