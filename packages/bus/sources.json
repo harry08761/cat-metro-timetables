@@ -2255,12 +2255,6 @@
       "operator": "San Diego Metropolitan Transit System",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22",
       "terms": "https://www.sdmts.com/business-center-developers/terms-and-conditions"
-    },
-    {
-      "id": "us-dfd0d79b27e25fb",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "North County Transit District",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     }
   ],
   "sanFrancisco": [

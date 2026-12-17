@@ -9,106 +9,106 @@ Dates are local to the transit city. The end date is the last included dated ser
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
 | aberdeen | 164 | 2,836 | 20270306 |
-| albuquerque | 29 | 1,846 | 20270317 |
-| atlanta | 101 | 8,413 | 20270317 |
-| austin | 69 | 2,329 | 20270109 |
-| baltimore | 123 | 5,495 | 20270317 |
-| belfast | 259 | 4,524 | 20270316 |
-| birmingham | 416 | 9,193 | 20270316 |
+| albuquerque | 29 | 1,846 | 20270318 |
+| atlanta | 101 | 8,413 | 20270318 |
+| austin | 70 | 2,334 | 20270318 |
+| baltimore | 123 | 5,495 | 20270318 |
+| belfast | 259 | 4,524 | 20270317 |
+| birmingham | 416 | 9,191 | 20270317 |
 | blackpool | 36 | 1,725 | 20270306 |
-| boston | 248 | 8,864 | 20270317 |
+| boston | 248 | 8,864 | 20270318 |
 | bournemouth | 90 | 2,679 | 20270306 |
 | brighton | 92 | 2,837 | 20270306 |
 | bristol | 133 | 3,501 | 20270306 |
-| buffalo | 54 | 3,626 | 20270227 |
+| buffalo | 58 | 3,627 | 20270227 |
 | cambridge | 59 | 1,849 | 20270306 |
 | cardiff | 111 | 3,005 | 20270306 |
 | charlotte | 62 | 2,852 | 20270131 |
-| chiba | 2 | 62 | 20270317 |
-| chicago | 226 | 20,516 | 20270317 |
-| cincinnati | 81 | 4,438 | 20270317 |
+| chiba | 2 | 62 | 20270318 |
+| chicago | 226 | 20,555 | 20270318 |
+| cincinnati | 81 | 4,438 | 20270318 |
 | cleveland | 53 | 6,144 | 20270313 |
 | coventry | 133 | 2,739 | 20270306 |
-| dallas | 93 | 7,054 | 20270317 |
-| denver | 157 | 10,100 | 20270317 |
+| dallas | 93 | 7,054 | 20270318 |
+| denver | 157 | 10,100 | 20270318 |
 | derby | 89 | 3,212 | 20270306 |
-| detroit | 165 | 10,539 | 20270317 |
+| detroit | 165 | 10,539 | 20270318 |
 | dundee | 154 | 2,419 | 20270306 |
 | edinburgh | 175 | 5,110 | 20270306 |
-| elPaso | 46 | 2,194 | 20270317 |
-| fortLauderdale | 125 | 10,530 | 20270317 |
+| elPaso | 46 | 2,194 | 20270318 |
+| fortLauderdale | 125 | 10,530 | 20270318 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270317 |
+| fukuoka | 35 | 966 | 20270318 |
 | glasgow | 248 | 8,194 | 20270306 |
-| hamamatsu | 88 | 1,209 | 20270317 |
-| hiroshima | 382 | 6,971 | 20270317 |
+| hamamatsu | 88 | 1,209 | 20270318 |
+| hiroshima | 382 | 6,971 | 20270318 |
 | honolulu | 117 | 3,807 | 20270306 |
-| houston | 149 | 8,761 | 20270317 |
+| houston | 149 | 8,761 | 20270318 |
 | hull | 127 | 2,462 | 20270306 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270317 |
-| kitakyushu | 55 | 1,106 | 20270317 |
-| kobe | 51 | 806 | 20270317 |
-| kumamoto | 719 | 3,750 | 20270317 |
-| kyoto | 5 | 47 | 20270317 |
-| lasVegas | 39 | 3,769 | 20270317 |
-| leeds | 316 | 10,607 | 20270316 |
+| kawasaki | 48 | 918 | 20270318 |
+| kitakyushu | 55 | 1,106 | 20270318 |
+| kobe | 51 | 806 | 20270318 |
+| kumamoto | 719 | 3,750 | 20270318 |
+| kyoto | 5 | 47 | 20270318 |
+| lasVegas | 39 | 3,769 | 20270318 |
+| leeds | 318 | 10,609 | 20270317 |
 | leicester | 119 | 3,473 | 20270306 |
-| liverpool | 249 | 5,311 | 20270316 |
-| london | 1,338 | 28,311 | 20270316 |
-| losAngeles | 455 | 28,505 | 20270317 |
-| manchester | 312 | 8,397 | 20270316 |
-| miami | 144 | 8,909 | 20270317 |
+| liverpool | 268 | 5,316 | 20270317 |
+| london | 1,338 | 28,429 | 20270317 |
+| losAngeles | 455 | 28,524 | 20270318 |
+| manchester | 312 | 8,381 | 20270317 |
+| miami | 144 | 8,909 | 20270318 |
 | miltonKeynes | 87 | 1,689 | 20270306 |
-| milwaukee | 59 | 4,057 | 20270317 |
+| milwaukee | 59 | 4,057 | 20270318 |
 | minneapolis | 150 | 8,873 | 20270129 |
-| nagoya | 105 | 2,256 | 20270317 |
-| naha | 77 | 1,410 | 20270317 |
-| nashville | 40 | 1,767 | 20270317 |
-| newOrleans | 29 | 1,890 | 20270317 |
-| newYork | 853 | 28,868 | 20270317 |
-| newark | 834 | 27,865 | 20270317 |
-| newcastle | 279 | 5,706 | 20270316 |
-| niigata | 17 | 501 | 20270317 |
-| norfolk | 68 | 2,802 | 20270317 |
+| nagoya | 105 | 2,256 | 20270318 |
+| naha | 77 | 1,410 | 20270318 |
+| nashville | 40 | 1,767 | 20270318 |
+| newOrleans | 29 | 1,890 | 20270318 |
+| newYork | 853 | 28,868 | 20270318 |
+| newark | 834 | 27,865 | 20270318 |
+| newcastle | 279 | 5,668 | 20270317 |
+| niigata | 17 | 501 | 20270318 |
+| norfolk | 68 | 2,802 | 20270318 |
 | norwich | 120 | 2,837 | 20270306 |
 | nottingham | 179 | 4,655 | 20270306 |
-| okayama | 329 | 2,784 | 20270317 |
-| oklahomaCity | 48 | 1,727 | 20270317 |
-| orlando | 60 | 3,620 | 20270317 |
-| osaka | 16 | 212 | 20270317 |
+| okayama | 329 | 2,784 | 20270318 |
+| oklahomaCity | 48 | 1,727 | 20270318 |
+| orlando | 60 | 3,620 | 20270318 |
+| osaka | 16 | 212 | 20270318 |
 | oxford | 91 | 2,101 | 20270306 |
-| philadelphia | 176 | 14,268 | 20270317 |
+| philadelphia | 176 | 14,268 | 20270318 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 130 | 7,684 | 20270317 |
+| pittsburgh | 130 | 7,684 | 20270318 |
 | plymouth | 96 | 2,363 | 20270306 |
-| portland | 134 | 7,263 | 20270317 |
+| portland | 134 | 7,263 | 20270318 |
 | portsmouth | 42 | 1,624 | 20270306 |
-| providence | 75 | 3,998 | 20270317 |
+| providence | 75 | 3,998 | 20270318 |
 | reading | 85 | 2,242 | 20270306 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 138 | 3,668 | 20270317 |
-| sagamihara | 11 | 89 | 20270317 |
-| saitama | 19 | 706 | 20270317 |
-| saltLakeCity | 58 | 3,848 | 20270317 |
-| sanDiego | 111 | 4,801 | 20270130 |
-| sanFrancisco | 292 | 10,450 | 20270317 |
+| sacramento | 138 | 3,668 | 20270318 |
+| sagamihara | 11 | 89 | 20270318 |
+| saitama | 19 | 706 | 20270318 |
+| saltLakeCity | 58 | 3,848 | 20270318 |
+| sanDiego | 98 | 4,122 | 20270130 |
+| sanFrancisco | 292 | 10,450 | 20270318 |
 | sanJose | 64 | 3,093 | 20270110 |
-| sanJuan | 77 | 2,481 | 20270317 |
-| sapporo | 212 | 4,291 | 20270317 |
-| seattle | 193 | 8,559 | 20270317 |
-| sendai | 354 | 2,404 | 20270317 |
+| sanJuan | 77 | 2,481 | 20270318 |
+| sapporo | 212 | 4,291 | 20270318 |
+| seattle | 193 | 8,559 | 20270318 |
+| sendai | 354 | 2,404 | 20270318 |
 | sheffield | 213 | 6,395 | 20270306 |
-| shizuoka | 19 | 417 | 20270317 |
+| shizuoka | 19 | 417 | 20270318 |
 | southampton | 82 | 1,922 | 20270306 |
-| stLouis | 81 | 6,348 | 20270317 |
+| stLouis | 81 | 6,348 | 20270318 |
 | stokeOnTrent | 86 | 2,620 | 20270306 |
 | swansea | 109 | 3,375 | 20270306 |
-| tampa | 77 | 6,804 | 20270317 |
-| tokyo | 295 | 6,158 | 20270317 |
-| tucson | 59 | 2,505 | 20270317 |
-| washingtonDC | 432 | 19,261 | 20270317 |
-| yokohama | 13 | 85 | 20270317 |
+| tampa | 77 | 6,804 | 20270318 |
+| tokyo | 295 | 6,158 | 20270318 |
+| tucson | 59 | 2,505 | 20270318 |
+| washingtonDC | 432 | 19,261 | 20270318 |
+| yokohama | 13 | 85 | 20270318 |
 | york | 85 | 2,387 | 20270306 |
 
 ## Known gaps
@@ -119,7 +119,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 - **atlanta** — Atlanta-Region Transit Link Authority (published feed had no current service dates at review).
 - **boston** — Mission Hill Link, Inc. (registered feed unavailable); Town of Lexington (feed unavailable during latest refresh); Town of Lexington (published feed had no current service dates at review).
 - **cincinnati** — Clermont County, Ohio (published feed had no current service dates at review).
-- **fortLauderdale** — City of Coconut Creek (published feed had no current service dates at review); City of Coral Springs (published feed had no current service dates at review); City of Dania Beach (published feed had no current service dates at review); City of Deerfield Beach (published feed had no current service dates at review); City of Hallandale Beach (published feed had no current service dates at review); City of Hollywood (published feed had no current service dates at review); City of Lauderdale Lakes (published feed had no current service dates at review); City of Lauderhill (published feed had no current service dates at review); City of Margate (published feed had no current service dates at review); City of Miramar (published feed had no current service dates at review); City of Pembroke Pines (registered feed unavailable); City of Tamarac (registered feed unavailable); Town of Davie (registered feed unavailable).
+- **fortLauderdale** — City of Coconut Creek (published feed had no current service dates at review); City of Coral Springs (published feed had no current service dates at review); City of Dania Beach (published feed had no current service dates at review); City of Deerfield Beach (published feed had no current service dates at review); City of Hallandale Beach (feed unavailable during latest refresh); City of Hallandale Beach (published feed had no current service dates at review); City of Hollywood (feed unavailable during latest refresh); City of Hollywood (published feed had no current service dates at review); City of Lauderdale Lakes (published feed had no current service dates at review); City of Lauderhill (published feed had no current service dates at review); City of Margate (published feed had no current service dates at review); City of Miramar (published feed had no current service dates at review); City of Pembroke Pines (registered feed unavailable); City of Tamarac (registered feed unavailable); Town of Davie (registered feed unavailable).
 - **houston** — Harris County (published feed had no current service dates at review).
 - **kyoto** — Kyoto City Bus municipal timetables excluded pending a usable registered data source; available open operators are listed below.
 - **losAngeles** — Anaheim Transportation Network (registered feed unavailable); City of Bell (published feed had no current service dates at review); City of Calabasas (registered feed unavailable); City of Glendale (registered feed unavailable); City of Huntington Park (published feed had no current service dates at review); City of South Gate (published feed had no current service dates at review); City of Torrance (registered feed unavailable).
@@ -130,6 +130,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 - **sacramento** — Yolo County Transportation District (published feed had no current service dates at review).
 - **saitama** — 春日部市コミュニティバス (feed unavailable during latest refresh).
 - **sakai** — No public, redistributable package verified for Nankai Bus or Kintetsu Bus in the city.
+- **sanDiego** — North County Transit District (feed unavailable during latest refresh).
 - **sanJuan** — Municipality of Caguas (published feed had no current service dates at review); Municipality of Canovanas (published feed had no current service dates at review); Municipality of Carolina (published feed had no current service dates at review); Municipality of Catano (published feed had no current service dates at review); Municipality of Cayey (published feed had no current service dates at review); Municipality of Cidra (published feed had no current service dates at review); Municipality of Gurabo (published feed had no current service dates at review); Municipality of Juncos (published feed had no current service dates at review); Municipality of San Lorenzo (published feed had no current service dates at review); Municipality of Vega Baja (published feed had no current service dates at review).
 - **tokyo** — Closed or registration-restricted operator feeds are excluded; only the open operators listed under Tokyo are in the offline package.
 
@@ -732,7 +733,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 ### sanDiego
 
-- North County Transit District. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - San Diego Metropolitan Transit System. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>). Schedule and stop data provided by the San Diego Metropolitan Transit System. [Operator terms](<https://www.sdmts.com/business-center-developers/terms-and-conditions>).
 
 ### sanFrancisco
