@@ -26,9 +26,9 @@
       "validThrough": 20261231
     },
     "okayama": {
-      "sha256": "66482ae8d56f824e768a454d6c3d69cce30f1f7a078868be7e390443417f8fdc",
-      "sourceDate": "2026-11-01",
-      "validThrough": 20271031
+      "sha256": "3712ae74406d1e7175771c670f602abb490aecbcee80f1f460c1bd7b7e6d1c74",
+      "sourceDate": "2026-12-18",
+      "validThrough": 20271231
     },
     "sapporo": {
       "sha256": "36428497bc95e50557536eb71ae2e78da886971f20dd313c234197d349d18ffa",
