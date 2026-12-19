@@ -9,14 +9,14 @@ Dates are local to the transit city. The end date is the last included dated ser
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
 | aberdeen | 164 | 2,836 | 20270306 |
-| albuquerque | 29 | 1,846 | 20270319 |
-| atlanta | 101 | 8,413 | 20270319 |
-| austin | 70 | 2,334 | 20270319 |
-| baltimore | 123 | 5,495 | 20270319 |
-| belfast | 259 | 4,524 | 20270318 |
+| albuquerque | 29 | 1,846 | 20270320 |
+| atlanta | 101 | 8,413 | 20270320 |
+| austin | 70 | 2,334 | 20270320 |
+| baltimore | 123 | 5,495 | 20270320 |
+| belfast | 259 | 4,524 | 20270319 |
 | birmingham | 413 | 9,189 | 20270318 |
 | blackpool | 36 | 1,725 | 20270306 |
-| boston | 248 | 8,864 | 20270319 |
+| boston | 248 | 8,864 | 20270320 |
 | bournemouth | 90 | 2,679 | 20270306 |
 | brighton | 92 | 2,837 | 20270306 |
 | bristol | 133 | 3,501 | 20270306 |
@@ -24,91 +24,91 @@ Dates are local to the transit city. The end date is the last included dated ser
 | cambridge | 59 | 1,849 | 20270306 |
 | cardiff | 111 | 3,005 | 20270306 |
 | charlotte | 62 | 2,852 | 20270131 |
-| chiba | 2 | 62 | 20270319 |
-| chicago | 226 | 20,555 | 20270319 |
-| cincinnati | 81 | 4,431 | 20270319 |
+| chiba | 2 | 62 | 20270320 |
+| chicago | 226 | 20,555 | 20270320 |
+| cincinnati | 81 | 4,439 | 20270319 |
 | cleveland | 53 | 6,144 | 20270313 |
 | coventry | 133 | 2,739 | 20270306 |
 | dallas | 93 | 7,054 | 20270319 |
-| denver | 157 | 10,100 | 20270319 |
+| denver | 157 | 10,100 | 20270320 |
 | derby | 89 | 3,212 | 20270306 |
-| detroit | 165 | 10,539 | 20270319 |
+| detroit | 165 | 10,539 | 20270320 |
 | dundee | 154 | 2,419 | 20270306 |
 | edinburgh | 175 | 5,110 | 20270306 |
-| elPaso | 46 | 2,194 | 20270319 |
-| fortLauderdale | 125 | 10,530 | 20270319 |
+| elPaso | 46 | 2,194 | 20270320 |
+| fortLauderdale | 125 | 10,530 | 20270320 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270319 |
+| fukuoka | 35 | 966 | 20270320 |
 | glasgow | 248 | 8,194 | 20270306 |
-| hamamatsu | 88 | 1,209 | 20270319 |
-| hiroshima | 382 | 6,971 | 20270319 |
+| hamamatsu | 88 | 1,209 | 20270320 |
+| hiroshima | 382 | 6,971 | 20270320 |
 | honolulu | 117 | 3,807 | 20270306 |
 | houston | 149 | 8,761 | 20270319 |
 | hull | 127 | 2,462 | 20270306 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270319 |
-| kitakyushu | 55 | 1,106 | 20270319 |
-| kobe | 51 | 806 | 20270319 |
-| kumamoto | 719 | 3,750 | 20270319 |
-| kyoto | 5 | 47 | 20270319 |
-| lasVegas | 39 | 3,769 | 20270319 |
+| kawasaki | 48 | 918 | 20270320 |
+| kitakyushu | 55 | 1,106 | 20270320 |
+| kobe | 51 | 806 | 20270320 |
+| kumamoto | 719 | 3,750 | 20270320 |
+| kyoto | 5 | 47 | 20270320 |
+| lasVegas | 39 | 3,769 | 20270320 |
 | leeds | 318 | 10,609 | 20270318 |
 | leicester | 119 | 3,473 | 20270306 |
 | liverpool | 262 | 5,302 | 20270318 |
 | london | 1,337 | 28,468 | 20270318 |
-| losAngeles | 455 | 28,524 | 20270319 |
+| losAngeles | 455 | 28,524 | 20270320 |
 | manchester | 308 | 8,377 | 20270318 |
-| miami | 144 | 8,909 | 20270319 |
+| miami | 144 | 8,909 | 20270320 |
 | miltonKeynes | 87 | 1,689 | 20270306 |
-| milwaukee | 59 | 4,057 | 20270319 |
-| minneapolis | 150 | 8,873 | 20270129 |
-| nagoya | 105 | 2,256 | 20270319 |
-| naha | 77 | 1,410 | 20270319 |
-| nashville | 40 | 1,767 | 20270319 |
-| newOrleans | 29 | 1,890 | 20270319 |
-| newYork | 853 | 28,868 | 20270319 |
-| newark | 834 | 27,865 | 20270319 |
+| milwaukee | 59 | 4,057 | 20270320 |
+| minneapolis | 151 | 8,860 | 20270205 |
+| nagoya | 105 | 2,256 | 20270320 |
+| naha | 77 | 1,410 | 20270320 |
+| nashville | 40 | 1,767 | 20270320 |
+| newOrleans | 29 | 1,890 | 20270320 |
+| newYork | 853 | 28,868 | 20270320 |
+| newark | 834 | 27,865 | 20270320 |
 | newcastle | 274 | 5,663 | 20270318 |
-| niigata | 17 | 501 | 20270319 |
-| norfolk | 68 | 2,802 | 20270319 |
+| niigata | 17 | 501 | 20270320 |
+| norfolk | 68 | 2,802 | 20270320 |
 | norwich | 120 | 2,837 | 20270306 |
 | nottingham | 179 | 4,655 | 20270306 |
-| okayama | 329 | 2,784 | 20270319 |
-| oklahomaCity | 48 | 1,727 | 20270319 |
-| orlando | 60 | 3,620 | 20270319 |
-| osaka | 16 | 212 | 20270319 |
+| okayama | 329 | 2,784 | 20270320 |
+| oklahomaCity | 48 | 1,727 | 20270320 |
+| orlando | 60 | 3,620 | 20270320 |
+| osaka | 16 | 212 | 20270320 |
 | oxford | 91 | 2,101 | 20270306 |
-| philadelphia | 176 | 14,268 | 20270319 |
+| philadelphia | 176 | 14,268 | 20270320 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 130 | 7,684 | 20270319 |
+| pittsburgh | 130 | 7,684 | 20270320 |
 | plymouth | 96 | 2,363 | 20270306 |
-| portland | 134 | 7,264 | 20270319 |
+| portland | 134 | 7,264 | 20270320 |
 | portsmouth | 42 | 1,624 | 20270306 |
-| providence | 75 | 3,998 | 20270319 |
+| providence | 75 | 3,998 | 20270320 |
 | reading | 85 | 2,242 | 20270306 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 138 | 3,668 | 20270319 |
-| sagamihara | 11 | 89 | 20270319 |
-| saitama | 19 | 706 | 20270319 |
-| saltLakeCity | 58 | 3,848 | 20270319 |
+| sacramento | 138 | 3,668 | 20270320 |
+| sagamihara | 11 | 89 | 20270320 |
+| saitama | 19 | 706 | 20270320 |
+| saltLakeCity | 58 | 3,848 | 20270320 |
 | sanDiego | 98 | 4,122 | 20270130 |
-| sanFrancisco | 292 | 10,451 | 20270319 |
+| sanFrancisco | 292 | 10,451 | 20270320 |
 | sanJose | 64 | 3,093 | 20270110 |
-| sanJuan | 77 | 2,481 | 20270319 |
-| sapporo | 212 | 4,291 | 20270319 |
-| seattle | 193 | 8,562 | 20270319 |
-| sendai | 354 | 2,404 | 20270319 |
+| sanJuan | 77 | 2,481 | 20270320 |
+| sapporo | 212 | 4,291 | 20270320 |
+| seattle | 192 | 8,517 | 20270320 |
+| sendai | 354 | 2,406 | 20270320 |
 | sheffield | 213 | 6,395 | 20270306 |
-| shizuoka | 19 | 417 | 20270319 |
+| shizuoka | 19 | 417 | 20270320 |
 | southampton | 82 | 1,922 | 20270306 |
-| stLouis | 81 | 6,348 | 20270319 |
+| stLouis | 81 | 6,348 | 20270320 |
 | stokeOnTrent | 86 | 2,620 | 20270306 |
 | swansea | 109 | 3,375 | 20270306 |
-| tampa | 77 | 6,804 | 20270319 |
-| tokyo | 295 | 6,158 | 20270319 |
-| tucson | 59 | 2,505 | 20270319 |
-| washingtonDC | 432 | 19,262 | 20270319 |
-| yokohama | 13 | 85 | 20270319 |
+| tampa | 77 | 6,804 | 20270320 |
+| tokyo | 295 | 6,158 | 20270320 |
+| tucson | 59 | 2,505 | 20270320 |
+| washingtonDC | 432 | 19,262 | 20270320 |
+| yokohama | 13 | 85 | 20270320 |
 | york | 85 | 2,387 | 20270306 |
 
 ## Known gaps
@@ -132,6 +132,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 - **sakai** — No public, redistributable package verified for Nankai Bus or Kintetsu Bus in the city.
 - **sanDiego** — North County Transit District (feed unavailable during latest refresh).
 - **sanJuan** — Municipality of Caguas (published feed had no current service dates at review); Municipality of Canovanas (published feed had no current service dates at review); Municipality of Carolina (published feed had no current service dates at review); Municipality of Catano (published feed had no current service dates at review); Municipality of Cayey (published feed had no current service dates at review); Municipality of Cidra (published feed had no current service dates at review); Municipality of Gurabo (published feed had no current service dates at review); Municipality of Juncos (published feed had no current service dates at review); Municipality of San Lorenzo (published feed had no current service dates at review); Municipality of Vega Baja (published feed had no current service dates at review).
+- **seattle** — Muckleshoot Indian Tribe (feed unavailable during latest refresh).
 - **tokyo** — Closed or registration-restricted operator feeds are excluded; only the open operators listed under Tokyo are in the offline package.
 
 ## Source credits
@@ -779,7 +780,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 - City of Everett. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - King County. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>). Transit data provided by King County Metro.
-- Muckleshoot Indian Tribe. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Pierce County Transportation Benefit Area Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Snohomish County Public Transportation Benefit Area Corporation. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 

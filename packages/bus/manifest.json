@@ -12,63 +12,63 @@
       "validThrough": "20270306"
     },
     "albuquerque": {
-      "bytes": 1049532,
+      "bytes": 1049526,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/albuquerque-7068d170a9e69d20.sqlite.gz",
+      "path": "packages/bus/data/albuquerque-8f5da042f6a0fc45.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 29,
-      "sha256": "7068d170a9e69d2025b16d6ad58a3eb4ee061a33e987a49de5b07b6f4e14ff6b",
+      "sha256": "8f5da042f6a0fc45ba8cfa639b53e7bccf114b42d2d14b13497fcd309dd42167",
       "stops": 1846,
       "uncompressedBytes": 3186688,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/albuquerque-7068d170a9e69d20.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/albuquerque-8f5da042f6a0fc45.sqlite.gz",
+      "validThrough": "20270320"
     },
     "atlanta": {
-      "bytes": 15287363,
+      "bytes": 15287351,
       "operatorFeeds": 4,
-      "path": "packages/bus/data/atlanta-d4915e59a7168589.sqlite.gz",
+      "path": "packages/bus/data/atlanta-82afa441b856248d.sqlite.gz",
       "refreshThrough": "20261226",
       "routes": 101,
-      "sha256": "d4915e59a71685899074b9891734a5cdef9c4ea45535200b193dbdcb35f4890f",
+      "sha256": "82afa441b856248d458bca042664132222b237bd2675f2f1bfe630fe07de4289",
       "stops": 8413,
       "uncompressedBytes": 57098240,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/atlanta-d4915e59a7168589.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/atlanta-82afa441b856248d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "austin": {
-      "bytes": 6751011,
+      "bytes": 6751030,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/austin-701485dc03a89cca.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/austin-acf425d807e539e2.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 70,
-      "sha256": "701485dc03a89cca0a6d6c457704f6bd1ff60ecfa1c9a09381eb343140996268",
+      "sha256": "acf425d807e539e256850a3e05c0bd2f25826d5b325bcbf34cf51ff93141732a",
       "stops": 2334,
       "uncompressedBytes": 23744512,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/austin-701485dc03a89cca.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/austin-acf425d807e539e2.sqlite.gz",
+      "validThrough": "20270320"
     },
     "baltimore": {
-      "bytes": 4832390,
+      "bytes": 4832372,
       "operatorFeeds": 7,
-      "path": "packages/bus/data/baltimore-09d5084f684d28bd.sqlite.gz",
+      "path": "packages/bus/data/baltimore-674342fe225a5462.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 123,
-      "sha256": "09d5084f684d28bdee3116d41417701b534d81a714358bdcef730956f46c14a1",
+      "sha256": "674342fe225a5462d6b7ba179173d8e731e8b5d11e4ff382b05c57ffad1ce19e",
       "stops": 5495,
       "uncompressedBytes": 15831040,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/baltimore-09d5084f684d28bd.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/baltimore-674342fe225a5462.sqlite.gz",
+      "validThrough": "20270320"
     },
     "belfast": {
-      "bytes": 1604001,
-      "path": "packages/bus/data/belfast-df1c0183c306380e.sqlite.gz",
-      "refreshThrough": "20270318",
+      "bytes": 1604016,
+      "path": "packages/bus/data/belfast-12e162b766471285.sqlite.gz",
+      "refreshThrough": "20270319",
       "routes": 259,
-      "sha256": "df1c0183c306380e755d8f247e3f5ee8794fb9881c7116e736af3592c7121ee5",
+      "sha256": "12e162b766471285018363d68cc401972fb67d1f94ed358fa1884c8b00bfb2e0",
       "stops": 4524,
       "uncompressedBytes": 5160960,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/belfast-df1c0183c306380e.sqlite.gz",
-      "validThrough": "20270318"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/belfast-12e162b766471285.sqlite.gz",
+      "validThrough": "20270319"
     },
     "birmingham": {
       "bytes": 21259329,
@@ -93,19 +93,19 @@
       "validThrough": "20270306"
     },
     "boston": {
-      "bytes": 16334944,
+      "bytes": 16334106,
       "operatorFeeds": 8,
-      "path": "packages/bus/data/boston-f84b80cb4e491c5b.sqlite.gz",
+      "path": "packages/bus/data/boston-6087980cc95ba83d.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 248,
-      "sha256": "f84b80cb4e491c5b8a8c648177fbdf1c1a8ed2db29ca988626c5fbb2ef975b6c",
+      "sha256": "6087980cc95ba83dd3492baa0c0f9fbc579253b8fc49f82fb321ada168c63054",
       "stops": 8864,
       "unavailableOperators": [
         "Town of Lexington"
       ],
       "uncompressedBytes": 59658240,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/boston-f84b80cb4e491c5b.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/boston-6087980cc95ba83d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "bournemouth": {
       "bytes": 2597415,
@@ -175,63 +175,63 @@
       "validThrough": "20270306"
     },
     "charlotte": {
-      "bytes": 3059632,
+      "bytes": 3059615,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/charlotte-3ffe7e83b1dd52c7.sqlite.gz",
+      "path": "packages/bus/data/charlotte-c757945626b2f29f.sqlite.gz",
       "refreshThrough": "20270131",
       "routes": 62,
-      "sha256": "3ffe7e83b1dd52c703a3b295250c9d73f625a28cbe8c3fc8afed53419a30259b",
+      "sha256": "c757945626b2f29fa01e26aa844268680b7a97d1f187d96e49517cf47b85959b",
       "stops": 2852,
       "uncompressedBytes": 10403840,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/charlotte-3ffe7e83b1dd52c7.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/charlotte-c757945626b2f29f.sqlite.gz",
       "validThrough": "20270131"
     },
     "chiba": {
-      "bytes": 13610,
+      "bytes": 13608,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/chiba-33700aa90f7f3241.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/chiba-fb6c3eb4cb5571a9.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 2,
-      "sha256": "33700aa90f7f3241edd7f49619cbb41ffeeb3f85dded0319dce8cc3a109e87e8",
+      "sha256": "fb6c3eb4cb5571a9ec798bf503ed374203fa7e0061d53e02093bdf0296585e0e",
       "stops": 62,
       "uncompressedBytes": 65536,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/chiba-33700aa90f7f3241.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/chiba-fb6c3eb4cb5571a9.sqlite.gz",
+      "validThrough": "20270320"
     },
     "chicago": {
-      "bytes": 33024679,
+      "bytes": 33024551,
       "operatorFeeds": 6,
-      "path": "packages/bus/data/chicago-21e5143f823f4a83.sqlite.gz",
+      "path": "packages/bus/data/chicago-2617915fc8ca838d.sqlite.gz",
       "refreshThrough": "20270115",
       "routes": 226,
-      "sha256": "21e5143f823f4a83d59d4de4a5b7dd8da3f1f5ca8a3cf8ed07b74e2e03784797",
+      "sha256": "2617915fc8ca838d0cd99a6d8883f3ab3046038feb5c55cf88e873d0e3cd5c21",
       "stops": 20555,
-      "uncompressedBytes": 115109888,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/chicago-21e5143f823f4a83.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 115105792,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/chicago-2617915fc8ca838d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "cincinnati": {
-      "bytes": 3232734,
+      "bytes": 3233548,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/cincinnati-6eb67af9371b6ce7.sqlite.gz",
+      "path": "packages/bus/data/cincinnati-484fd1102aac00d4.sqlite.gz",
       "refreshThrough": "20270306",
       "routes": 81,
-      "sha256": "6eb67af9371b6ce7c404bf68438bc872600614dafe92f4f93a85a2f064423be6",
-      "stops": 4431,
-      "uncompressedBytes": 10522624,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/cincinnati-6eb67af9371b6ce7.sqlite.gz",
+      "sha256": "484fd1102aac00d4657fc856b22ce604c2d7decc3d213fb3a54c7222b2e39811",
+      "stops": 4439,
+      "uncompressedBytes": 10526720,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/cincinnati-484fd1102aac00d4.sqlite.gz",
       "validThrough": "20270319"
     },
     "cleveland": {
-      "bytes": 6858487,
+      "bytes": 6858477,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/cleveland-118fae72782cad92.sqlite.gz",
+      "path": "packages/bus/data/cleveland-59371b88cb2fb521.sqlite.gz",
       "refreshThrough": "20270123",
       "routes": 53,
-      "sha256": "118fae72782cad92cec8f3050e2b8a7cd6508b29a0f45505fafff89b37eee9f6",
+      "sha256": "59371b88cb2fb5218d741d9153b27257562855645a975ddde2a4316d9ab1d47a",
       "stops": 6144,
       "uncompressedBytes": 23560192,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/cleveland-118fae72782cad92.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/cleveland-59371b88cb2fb521.sqlite.gz",
       "validThrough": "20270313"
     },
     "coventry": {
@@ -246,28 +246,28 @@
       "validThrough": "20270306"
     },
     "dallas": {
-      "bytes": 5545620,
+      "bytes": 5545591,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/dallas-10da53266e5e10a0.sqlite.gz",
+      "path": "packages/bus/data/dallas-4f8f67feb54dcf19.sqlite.gz",
       "refreshThrough": "20270130",
       "routes": 93,
-      "sha256": "10da53266e5e10a098d1531bf8b6adde5de2983bcb46e9b442fb6af05828a5e3",
+      "sha256": "4f8f67feb54dcf1987f0c7aadfa554354725625145aa11d0b1ad2ea23de645e5",
       "stops": 7054,
       "uncompressedBytes": 19218432,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/dallas-10da53266e5e10a0.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/dallas-4f8f67feb54dcf19.sqlite.gz",
       "validThrough": "20270319"
     },
     "denver": {
-      "bytes": 5224899,
+      "bytes": 5224875,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/denver-34ce8854e7e773fb.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/denver-2b930eb0e23d7410.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 157,
-      "sha256": "34ce8854e7e773fb78957d36f1b348d5a705727233145343bb8a2e5b37a1a504",
+      "sha256": "2b930eb0e23d74108a195cecb206c971686b157b7dbd2ad6e2c4d17a7325e46f",
       "stops": 10100,
       "uncompressedBytes": 16236544,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/denver-34ce8854e7e773fb.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/denver-2b930eb0e23d7410.sqlite.gz",
+      "validThrough": "20270320"
     },
     "derby": {
       "bytes": 1206389,
@@ -281,16 +281,16 @@
       "validThrough": "20270306"
     },
     "detroit": {
-      "bytes": 5079031,
+      "bytes": 5079038,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/detroit-a9bf4d85c3c07a5e.sqlite.gz",
+      "path": "packages/bus/data/detroit-e477964b0a11e90d.sqlite.gz",
       "refreshThrough": "20270103",
       "routes": 165,
-      "sha256": "a9bf4d85c3c07a5e6d1f8ec41de34f8bbae51a6ac8a28d3ecf9f60177549a416",
+      "sha256": "e477964b0a11e90d7b1dae0e4f7968d3e455fec4566fc5f068a682a7d925902d",
       "stops": 10539,
       "uncompressedBytes": 15548416,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/detroit-a9bf4d85c3c07a5e.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/detroit-e477964b0a11e90d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "dundee": {
       "bytes": 2948201,
@@ -315,52 +315,52 @@
       "validThrough": "20270306"
     },
     "elPaso": {
-      "bytes": 886467,
+      "bytes": 886449,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/elPaso-47a326963976daba.sqlite.gz",
+      "path": "packages/bus/data/elPaso-ca99b8aeb9a315bf.sqlite.gz",
       "refreshThrough": "20270130",
       "routes": 46,
-      "sha256": "47a326963976dabab4e5908c0ef7a1bf991ff4a63a05cd1f5d8d467f262ef5bc",
+      "sha256": "ca99b8aeb9a315bf4ad573764074758d368ece33c039ae78d4113fa91a65929c",
       "stops": 2194,
       "uncompressedBytes": 2727936,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/elPaso-47a326963976daba.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/elPaso-ca99b8aeb9a315bf.sqlite.gz",
+      "validThrough": "20270320"
     },
     "fortLauderdale": {
-      "bytes": 7850187,
+      "bytes": 7850155,
       "operatorFeeds": 8,
-      "path": "packages/bus/data/fortLauderdale-0b76cb6e05ac99b3.sqlite.gz",
+      "path": "packages/bus/data/fortLauderdale-a94b01e61ac83ab2.sqlite.gz",
       "refreshThrough": "20270109",
       "routes": 125,
-      "sha256": "0b76cb6e05ac99b36697777127fc8f51bcf6a8890e6a82988ec728b0525ad9ba",
+      "sha256": "a94b01e61ac83ab28b78f7c90dcd3b0932f08ef2b30b935b3ab8dc4f13fdbb14",
       "stops": 10530,
       "uncompressedBytes": 24576000,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fortLauderdale-0b76cb6e05ac99b3.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fortLauderdale-a94b01e61ac83ab2.sqlite.gz",
+      "validThrough": "20270320"
     },
     "fortWorth": {
-      "bytes": 1127030,
+      "bytes": 1127023,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/fortWorth-b0902db087f63dd4.sqlite.gz",
+      "path": "packages/bus/data/fortWorth-79a92d07a0d468e7.sqlite.gz",
       "refreshThrough": "20270130",
       "routes": 34,
-      "sha256": "b0902db087f63dd4c5303463c5ad292862166faf8531e99eb7017377a3f679e7",
+      "sha256": "79a92d07a0d468e7f397cb2f59ac96786c071536eddd1c9905580747815f0fd1",
       "stops": 1566,
       "uncompressedBytes": 3784704,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fortWorth-b0902db087f63dd4.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fortWorth-79a92d07a0d468e7.sqlite.gz",
       "validThrough": "20270130"
     },
     "fukuoka": {
-      "bytes": 207579,
+      "bytes": 207563,
       "operatorFeeds": 10,
-      "path": "packages/bus/data/fukuoka-58be0fec820f2f3a.sqlite.gz",
-      "refreshThrough": "20270318",
+      "path": "packages/bus/data/fukuoka-77de580d92997b40.sqlite.gz",
+      "refreshThrough": "20270319",
       "routes": 35,
-      "sha256": "58be0fec820f2f3ae9f31c0d642a437b9e9ce35bf9f50e025379d1603e38f9ca",
+      "sha256": "77de580d92997b402d38801a981dd535606e5a3a3f873220987e9021463ab32f",
       "stops": 966,
       "uncompressedBytes": 606208,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fukuoka-58be0fec820f2f3a.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/fukuoka-77de580d92997b40.sqlite.gz",
+      "validThrough": "20270320"
     },
     "glasgow": {
       "bytes": 22091899,
@@ -374,51 +374,51 @@
       "validThrough": "20270306"
     },
     "hamamatsu": {
-      "bytes": 213563,
+      "bytes": 213532,
       "operatorFeeds": 8,
-      "path": "packages/bus/data/hamamatsu-e3d6b0335050159d.sqlite.gz",
+      "path": "packages/bus/data/hamamatsu-c1c6a16ebf5f1003.sqlite.gz",
       "refreshThrough": "20261228",
       "routes": 88,
-      "sha256": "e3d6b0335050159d9aece39e23b7199534f240617a48d00766e2ca7b079149f2",
+      "sha256": "c1c6a16ebf5f1003ca165263acb1189a71e2b9ba2546acf757854661a9dc634e",
       "stops": 1209,
       "uncompressedBytes": 589824,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/hamamatsu-e3d6b0335050159d.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/hamamatsu-c1c6a16ebf5f1003.sqlite.gz",
+      "validThrough": "20270320"
     },
     "hiroshima": {
-      "bytes": 3513164,
+      "bytes": 3513729,
       "operatorFeeds": 13,
-      "path": "packages/bus/data/hiroshima-bf2c8515ff70ae05.sqlite.gz",
+      "path": "packages/bus/data/hiroshima-a96cb4ca0b771d0f.sqlite.gz",
       "refreshThrough": "20270219",
       "routes": 382,
-      "sha256": "bf2c8515ff70ae05ac4b06574cc49482b55feed9322155de1d16e2a942022dbf",
+      "sha256": "a96cb4ca0b771d0f02953daf3d80d27cb0f2931f01c8c42bffea738a7e3ca7fd",
       "stops": 6971,
       "uncompressedBytes": 11952128,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/hiroshima-bf2c8515ff70ae05.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/hiroshima-a96cb4ca0b771d0f.sqlite.gz",
+      "validThrough": "20270320"
     },
     "honolulu": {
-      "bytes": 4633294,
+      "bytes": 4633233,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/honolulu-641ef0187a01ca2e.sqlite.gz",
+      "path": "packages/bus/data/honolulu-68d13b2e573a7ac4.sqlite.gz",
       "refreshThrough": "20270306",
       "routes": 117,
-      "sha256": "641ef0187a01ca2e24a541b6df8ff78dcb7ea2810be7af983fa5974e96559f0c",
+      "sha256": "68d13b2e573a7ac4f8b5fe786d5d64a88c8f4b30929d2eda79323c26f46b3085",
       "stops": 3807,
       "uncompressedBytes": 15048704,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/honolulu-641ef0187a01ca2e.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/honolulu-68d13b2e573a7ac4.sqlite.gz",
       "validThrough": "20270306"
     },
     "houston": {
-      "bytes": 8438271,
+      "bytes": 8438266,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/houston-3ca02402f85aae3b.sqlite.gz",
+      "path": "packages/bus/data/houston-3e9df1861ac287d0.sqlite.gz",
       "refreshThrough": "20270213",
       "routes": 149,
-      "sha256": "3ca02402f85aae3be120bf03b794b137165f6bc74b15381698cbda39fb119a0b",
+      "sha256": "3e9df1861ac287d0a61d9eab480c7d9eb10b24747978ca6c9b0b663fefbc841a",
       "stops": 8761,
       "uncompressedBytes": 27815936,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/houston-3ca02402f85aae3b.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/houston-3e9df1861ac287d0.sqlite.gz",
       "validThrough": "20270319"
     },
     "hull": {
@@ -433,88 +433,88 @@
       "validThrough": "20270306"
     },
     "kansasCity": {
-      "bytes": 1290360,
+      "bytes": 1290337,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/kansasCity-d5efe6313a4f00af.sqlite.gz",
+      "path": "packages/bus/data/kansasCity-adcac28a61dcb313.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 43,
-      "sha256": "d5efe6313a4f00af60adaef24c4ae3b220cc0378dff5321821227275afa7ac48",
+      "sha256": "adcac28a61dcb3138edf00d42c1762241ab97299266a2c3cbf2b99896a8ddc77",
       "stops": 3202,
       "uncompressedBytes": 4022272,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kansasCity-d5efe6313a4f00af.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kansasCity-adcac28a61dcb313.sqlite.gz",
       "validThrough": "20270115"
     },
     "kawasaki": {
-      "bytes": 1829491,
+      "bytes": 1829480,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/kawasaki-861dc360727f48ef.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/kawasaki-0aa36dcb826fef10.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 48,
-      "sha256": "861dc360727f48ef61d68978c526c344b0e82763c6b22fe8c37f43dc38b4ac2f",
+      "sha256": "0aa36dcb826fef10d6f4ae7f7e6d39380aa40dff999580b5ee79e0f43073378e",
       "stops": 918,
       "uncompressedBytes": 6750208,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kawasaki-861dc360727f48ef.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kawasaki-0aa36dcb826fef10.sqlite.gz",
+      "validThrough": "20270320"
     },
     "kitakyushu": {
-      "bytes": 168317,
+      "bytes": 168296,
       "operatorFeeds": 14,
-      "path": "packages/bus/data/kitakyushu-5851c05bd02fbb77.sqlite.gz",
+      "path": "packages/bus/data/kitakyushu-2f67aaaea31b5f58.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 55,
-      "sha256": "5851c05bd02fbb77f74581f0c9e6649510dc109f1d285f6815b9e93df5662f39",
+      "sha256": "2f67aaaea31b5f581c8928711a5984e0049b825ced82085a183ef7a00281029b",
       "stops": 1106,
       "uncompressedBytes": 450560,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kitakyushu-5851c05bd02fbb77.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kitakyushu-2f67aaaea31b5f58.sqlite.gz",
+      "validThrough": "20270320"
     },
     "kobe": {
-      "bytes": 147163,
+      "bytes": 147164,
       "operatorFeeds": 9,
-      "path": "packages/bus/data/kobe-76c5e88c489f2f2c.sqlite.gz",
-      "refreshThrough": "20270314",
+      "path": "packages/bus/data/kobe-21c4a4caa4456df7.sqlite.gz",
+      "refreshThrough": "20270319",
       "routes": 51,
-      "sha256": "76c5e88c489f2f2cc7041f38c7838c167a61d7fcd41b20edf141dd7f80ddea16",
+      "sha256": "21c4a4caa4456df7f65ab5ea4a05e4dd7715765c863251ff7f5fee3b4c98f335",
       "stops": 806,
       "uncompressedBytes": 417792,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kobe-76c5e88c489f2f2c.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kobe-21c4a4caa4456df7.sqlite.gz",
+      "validThrough": "20270320"
     },
     "kumamoto": {
-      "bytes": 3096637,
+      "bytes": 3096623,
       "operatorFeeds": 5,
-      "path": "packages/bus/data/kumamoto-7adb634016682287.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/kumamoto-8f07f53fffebcbb1.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 719,
-      "sha256": "7adb634016682287290948d00bf09ea4fcb33567aaf99f1681aa3e39b90309f7",
+      "sha256": "8f07f53fffebcbb173b4d816871d56010502b9d2d8e6b72afd768f3c10deabb2",
       "stops": 3750,
       "uncompressedBytes": 10473472,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kumamoto-7adb634016682287.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kumamoto-8f07f53fffebcbb1.sqlite.gz",
+      "validThrough": "20270320"
     },
     "kyoto": {
       "bytes": 7459,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/kyoto-c85926f1b23a0b19.sqlite.gz",
+      "path": "packages/bus/data/kyoto-bad196fedee16573.sqlite.gz",
       "refreshThrough": "20270315",
       "routes": 5,
-      "sha256": "c85926f1b23a0b192b65eafae4646acc25e78e89b7950063fb8d8025df361a94",
+      "sha256": "bad196fedee1657348ffee441ba37b83e1028db82b7f433e9fda58cf0917d2d9",
       "stops": 47,
       "uncompressedBytes": 49152,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kyoto-c85926f1b23a0b19.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/kyoto-bad196fedee16573.sqlite.gz",
+      "validThrough": "20270320"
     },
     "lasVegas": {
-      "bytes": 3436732,
+      "bytes": 3437028,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/lasVegas-e1e07040e7516418.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/lasVegas-d54a6868246f3abe.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 39,
-      "sha256": "e1e07040e75164180098d452649c074bfec211b530358d5f793cf03065d314fd",
+      "sha256": "d54a6868246f3abe98f0455edce9311517ff35e4e31283e11e4227c6cd78b7b1",
       "stops": 3769,
       "uncompressedBytes": 10559488,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/lasVegas-e1e07040e7516418.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/lasVegas-d54a6868246f3abe.sqlite.gz",
+      "validThrough": "20270320"
     },
     "leeds": {
       "bytes": 12330878,
@@ -561,16 +561,16 @@
       "validThrough": "20270318"
     },
     "losAngeles": {
-      "bytes": 30317823,
+      "bytes": 30221291,
       "operatorFeeds": 33,
-      "path": "packages/bus/data/losAngeles-559f135ce9f23db4.sqlite.gz",
+      "path": "packages/bus/data/losAngeles-9714fa3497323ef8.sqlite.gz",
       "refreshThrough": "20261230",
       "routes": 455,
-      "sha256": "559f135ce9f23db40929b12b4aade2e9049c37a8101ba92ca0109a6b0e9bfa67",
+      "sha256": "9714fa3497323ef864a40ffc22cd5074ec35b1f570f203ace19d7e7235827bc5",
       "stops": 28524,
-      "uncompressedBytes": 114233344,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/losAngeles-559f135ce9f23db4.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 113655808,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/losAngeles-9714fa3497323ef8.sqlite.gz",
+      "validThrough": "20270320"
     },
     "manchester": {
       "bytes": 5285824,
@@ -584,16 +584,16 @@
       "validThrough": "20270318"
     },
     "miami": {
-      "bytes": 7758554,
+      "bytes": 7758514,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/miami-1afc2911a3c6fbfb.sqlite.gz",
+      "path": "packages/bus/data/miami-42b0dcd97b130bde.sqlite.gz",
       "refreshThrough": "20270116",
       "routes": 144,
-      "sha256": "1afc2911a3c6fbfb68bd0549e23b7e0c0018e5ccdd189a60cd40fc1c02b3e8c0",
+      "sha256": "42b0dcd97b130bde77e5fc6acbb6a0b826224d26dc39ad29947b940545d16e57",
       "stops": 8909,
       "uncompressedBytes": 23752704,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/miami-1afc2911a3c6fbfb.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/miami-42b0dcd97b130bde.sqlite.gz",
+      "validThrough": "20270320"
     },
     "miltonKeynes": {
       "bytes": 659893,
@@ -607,100 +607,100 @@
       "validThrough": "20270306"
     },
     "milwaukee": {
-      "bytes": 3574793,
+      "bytes": 3574734,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/milwaukee-e85fdfbe2a15969c.sqlite.gz",
+      "path": "packages/bus/data/milwaukee-13692541f351f43d.sqlite.gz",
       "refreshThrough": "20270306",
       "routes": 59,
-      "sha256": "e85fdfbe2a15969c214165193a78ecbb5ac0d2e468b699c34f111087c37490f7",
+      "sha256": "13692541f351f43d9df65900d466c7deb6f43dfdf1d86c529915d20641a6b0c4",
       "stops": 4057,
       "uncompressedBytes": 11964416,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/milwaukee-e85fdfbe2a15969c.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/milwaukee-13692541f351f43d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "minneapolis": {
-      "bytes": 6708406,
+      "bytes": 6689795,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/minneapolis-9dcff73021bd9bf5.sqlite.gz",
+      "path": "packages/bus/data/minneapolis-7027ef02981884fc.sqlite.gz",
       "refreshThrough": "20261231",
-      "routes": 150,
-      "sha256": "9dcff73021bd9bf5020414a271043bba662cf8f7a4ecc5b0d43262e2f9aa2a31",
-      "stops": 8873,
-      "uncompressedBytes": 22675456,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/minneapolis-9dcff73021bd9bf5.sqlite.gz",
-      "validThrough": "20270129"
+      "routes": 151,
+      "sha256": "7027ef02981884fc15b3ad7229d54d9a0f3ff520178188fefb44da07cf3cc788",
+      "stops": 8860,
+      "uncompressedBytes": 22614016,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/minneapolis-7027ef02981884fc.sqlite.gz",
+      "validThrough": "20270205"
     },
     "nagoya": {
-      "bytes": 423463,
+      "bytes": 423462,
       "operatorFeeds": 23,
-      "path": "packages/bus/data/nagoya-9bae889730062b40.sqlite.gz",
+      "path": "packages/bus/data/nagoya-8eb030d9f59f343b.sqlite.gz",
       "refreshThrough": "20270110",
       "routes": 105,
-      "sha256": "9bae889730062b4068db684f96b392f26939b3db76230fa6b8eb6e817736980c",
+      "sha256": "8eb030d9f59f343bcf4bc204c06e14aaef520aaa9c5432eb6edaba54eb0a6a8d",
       "stops": 2256,
       "uncompressedBytes": 1179648,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/nagoya-9bae889730062b40.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/nagoya-8eb030d9f59f343b.sqlite.gz",
+      "validThrough": "20270320"
     },
     "naha": {
-      "bytes": 436054,
+      "bytes": 436050,
       "operatorFeeds": 8,
-      "path": "packages/bus/data/naha-204e5e20125e3ab6.sqlite.gz",
+      "path": "packages/bus/data/naha-52c20bf30252a782.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 77,
-      "sha256": "204e5e20125e3ab6e3d213bed456726f58ab6390b8d73dc3cfe18b36a4e82a1e",
+      "sha256": "52c20bf30252a782ac3c5859b7d14c68ab9d6f590cd16a6355cc340f648388ae",
       "stops": 1410,
       "uncompressedBytes": 1298432,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/naha-204e5e20125e3ab6.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/naha-52c20bf30252a782.sqlite.gz",
+      "validThrough": "20270320"
     },
     "nashville": {
-      "bytes": 2601371,
+      "bytes": 2601370,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/nashville-55bba5c63b380504.sqlite.gz",
+      "path": "packages/bus/data/nashville-edaabe72e5593540.sqlite.gz",
       "refreshThrough": "20270201",
       "routes": 40,
-      "sha256": "55bba5c63b3805048197044b661e373c3880c4b0a087a090b2c0f77830b4ffec",
+      "sha256": "edaabe72e55935402c0a2fd2f2217b67abf84ab72efe3045bb9e4ae90664fbc3",
       "stops": 1767,
       "uncompressedBytes": 9003008,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/nashville-55bba5c63b380504.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/nashville-edaabe72e5593540.sqlite.gz",
+      "validThrough": "20270320"
     },
     "newOrleans": {
-      "bytes": 1887172,
+      "bytes": 1887168,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/newOrleans-d90bd30c8ae475be.sqlite.gz",
+      "path": "packages/bus/data/newOrleans-046fdb6f987f3f0c.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 29,
-      "sha256": "d90bd30c8ae475be8c10516694bb8875eaea88573fc36ce0fc64a4137634eb01",
+      "sha256": "046fdb6f987f3f0c6ef8ba609bf84ea4c217e5dd0f7d0697d0eee50cb3e9a410",
       "stops": 1890,
       "uncompressedBytes": 6369280,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newOrleans-d90bd30c8ae475be.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newOrleans-046fdb6f987f3f0c.sqlite.gz",
+      "validThrough": "20270320"
     },
     "newYork": {
-      "bytes": 44718283,
+      "bytes": 44715732,
       "operatorFeeds": 17,
-      "path": "packages/bus/data/newYork-0c0dbac6168791fb.sqlite.gz",
+      "path": "packages/bus/data/newYork-9e4e3e8160f88da6.sqlite.gz",
       "refreshThrough": "20261230",
       "routes": 853,
-      "sha256": "0c0dbac6168791fb44035b5166211d2813a294e6a8bf771bfd11adfa2aec0836",
+      "sha256": "9e4e3e8160f88da692c2c62a7e2d7773d69575d1dd2409890dbb8643e1265b45",
       "stops": 28868,
       "uncompressedBytes": 160280576,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newYork-0c0dbac6168791fb.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newYork-9e4e3e8160f88da6.sqlite.gz",
+      "validThrough": "20270320"
     },
     "newark": {
-      "bytes": 44273981,
+      "bytes": 44272963,
       "operatorFeeds": 17,
-      "path": "packages/bus/data/newark-1b74d3a2c064eb46.sqlite.gz",
+      "path": "packages/bus/data/newark-b60c753f92cd2769.sqlite.gz",
       "refreshThrough": "20261230",
       "routes": 834,
-      "sha256": "1b74d3a2c064eb46e0b2ba8d86a9d9a7a23ae282250fd1a69250101b8f63bb7b",
+      "sha256": "b60c753f92cd2769b85e46309ba8255920056a459995433e5516609e03caa2cc",
       "stops": 27865,
       "uncompressedBytes": 157212672,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newark-1b74d3a2c064eb46.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/newark-b60c753f92cd2769.sqlite.gz",
+      "validThrough": "20270320"
     },
     "newcastle": {
       "bytes": 6363244,
@@ -714,28 +714,28 @@
       "validThrough": "20270318"
     },
     "niigata": {
-      "bytes": 58666,
+      "bytes": 58655,
       "operatorFeeds": 7,
-      "path": "packages/bus/data/niigata-e9f213181288d56b.sqlite.gz",
+      "path": "packages/bus/data/niigata-e5e1ed71152c2ed5.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 17,
-      "sha256": "e9f213181288d56bfc99db5da3d426eca2d0919659b7e588bcf1e1c9663236e1",
+      "sha256": "e5e1ed71152c2ed57ed3e5c8383f7a473ef60c2baf79205e2fb80a2460673bcb",
       "stops": 501,
       "uncompressedBytes": 188416,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/niigata-e9f213181288d56b.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/niigata-e5e1ed71152c2ed5.sqlite.gz",
+      "validThrough": "20270320"
     },
     "norfolk": {
-      "bytes": 2657392,
+      "bytes": 2657370,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/norfolk-2da9e46028a8988a.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/norfolk-696859ce428e34d4.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 68,
-      "sha256": "2da9e46028a8988abfb0186e80816446d2a31472ea596194b4450fd5168ba83e",
+      "sha256": "696859ce428e34d43a38b25ae8abb87f62070ffe039060261da1357fd32fab19",
       "stops": 2802,
       "uncompressedBytes": 9441280,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/norfolk-2da9e46028a8988a.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/norfolk-696859ce428e34d4.sqlite.gz",
+      "validThrough": "20270320"
     },
     "norwich": {
       "bytes": 2419661,
@@ -760,52 +760,52 @@
       "validThrough": "20270306"
     },
     "okayama": {
-      "bytes": 828851,
+      "bytes": 1042261,
       "operatorFeeds": 10,
-      "path": "packages/bus/data/okayama-800613d4b1b95f08.sqlite.gz",
-      "refreshThrough": "20261230",
+      "path": "packages/bus/data/okayama-f7928ae16b4b6a3a.sqlite.gz",
+      "refreshThrough": "20270131",
       "routes": 329,
-      "sha256": "800613d4b1b95f08c4c1ef6eab002ff6cd44d5a0f74d9097eed64463a63eb028",
+      "sha256": "f7928ae16b4b6a3ae2a5c9695dcc56b033c2137ac747d3b6295d5543333c73eb",
       "stops": 2784,
-      "uncompressedBytes": 2617344,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/okayama-800613d4b1b95f08.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 3444736,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/okayama-f7928ae16b4b6a3a.sqlite.gz",
+      "validThrough": "20270320"
     },
     "oklahomaCity": {
       "bytes": 1506888,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/oklahomaCity-70a7543878fd53f5.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/oklahomaCity-741091fc02aa2569.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 48,
-      "sha256": "70a7543878fd53f5cf2dee57f55ca17ab281faaa052e08e4617431bb3355c9c9",
+      "sha256": "741091fc02aa25693e0efa183437dd644ab0d217942d0d3a2db3afeb515c8e19",
       "stops": 1727,
       "uncompressedBytes": 6103040,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/oklahomaCity-70a7543878fd53f5.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/oklahomaCity-741091fc02aa2569.sqlite.gz",
+      "validThrough": "20270320"
     },
     "orlando": {
-      "bytes": 451259,
+      "bytes": 451254,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/orlando-2c29833412b7feaf.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/orlando-715f5215f8b6868a.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 60,
-      "sha256": "2c29833412b7feafab255419e0b8fc86e132783b172cb194b376a9a7abec9d03",
+      "sha256": "715f5215f8b6868ab62b0abf1cca7a143535c4779476b3520104e1ebd74dd1b8",
       "stops": 3620,
       "uncompressedBytes": 1220608,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/orlando-2c29833412b7feaf.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/orlando-715f5215f8b6868a.sqlite.gz",
+      "validThrough": "20270320"
     },
     "osaka": {
-      "bytes": 44832,
+      "bytes": 44836,
       "operatorFeeds": 6,
-      "path": "packages/bus/data/osaka-9976748c59f36b03.sqlite.gz",
+      "path": "packages/bus/data/osaka-f9300902961400de.sqlite.gz",
       "refreshThrough": "20270315",
       "routes": 16,
-      "sha256": "9976748c59f36b037eea5b53e8419f31c3c6840f4c18b387c16e885034aa5c78",
+      "sha256": "f9300902961400de76f7c08b6f364940f811c0ef6129c362f6a807a337999ff3",
       "stops": 212,
       "uncompressedBytes": 163840,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/osaka-9976748c59f36b03.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/osaka-f9300902961400de.sqlite.gz",
+      "validThrough": "20270320"
     },
     "oxford": {
       "bytes": 1695458,
@@ -819,40 +819,40 @@
       "validThrough": "20270306"
     },
     "philadelphia": {
-      "bytes": 16438685,
+      "bytes": 16438276,
       "operatorFeeds": 6,
-      "path": "packages/bus/data/philadelphia-00e7284b00c78900.sqlite.gz",
+      "path": "packages/bus/data/philadelphia-c0ffbf19df89ea92.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 176,
-      "sha256": "00e7284b00c7890058fdfb16b16508f07b352f3cd5c9c717274ae04f7d9786e7",
+      "sha256": "c0ffbf19df89ea92abbfa0183089ade789e10f89ae5e87f70b3b4aaedcbb60c2",
       "stops": 14268,
       "uncompressedBytes": 55054336,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/philadelphia-00e7284b00c78900.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/philadelphia-c0ffbf19df89ea92.sqlite.gz",
+      "validThrough": "20270320"
     },
     "phoenix": {
-      "bytes": 5919800,
+      "bytes": 5919677,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/phoenix-3e7a2e3bb8ec036f.sqlite.gz",
+      "path": "packages/bus/data/phoenix-9856c832588fccb3.sqlite.gz",
       "refreshThrough": "20270124",
       "routes": 107,
-      "sha256": "3e7a2e3bb8ec036ffe4938198097e549ce98930d802c2d9f800091225d727cc1",
+      "sha256": "9856c832588fccb3b7cd163f1e2fc7ad1c11aa4666ad2394baac910221b1b731",
       "stops": 7859,
       "uncompressedBytes": 18939904,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/phoenix-3e7a2e3bb8ec036f.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/phoenix-9856c832588fccb3.sqlite.gz",
       "validThrough": "20270124"
     },
     "pittsburgh": {
-      "bytes": 5861992,
+      "bytes": 5861956,
       "operatorFeeds": 6,
-      "path": "packages/bus/data/pittsburgh-40a2a860bfb34c0b.sqlite.gz",
+      "path": "packages/bus/data/pittsburgh-81c77b45db822856.sqlite.gz",
       "refreshThrough": "20261231",
       "routes": 130,
-      "sha256": "40a2a860bfb34c0bee033f68ce4ec6f8d84802f7c15bb5af2f34bd6736ba74fc",
+      "sha256": "81c77b45db8228567bd0f83efd44241b6d42d295f9639545dc03f70a7692524b",
       "stops": 7684,
       "uncompressedBytes": 18456576,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/pittsburgh-40a2a860bfb34c0b.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/pittsburgh-81c77b45db822856.sqlite.gz",
+      "validThrough": "20270320"
     },
     "plymouth": {
       "bytes": 1336717,
@@ -866,16 +866,16 @@
       "validThrough": "20270306"
     },
     "portland": {
-      "bytes": 7815633,
+      "bytes": 12291993,
       "operatorFeeds": 7,
-      "path": "packages/bus/data/portland-5a8f12e7f96e6fbd.sqlite.gz",
+      "path": "packages/bus/data/portland-493164db4d86703e.sqlite.gz",
       "refreshThrough": "20270201",
       "routes": 134,
-      "sha256": "5a8f12e7f96e6fbde7a51540037064c11df631983295a49346030b461794ea1a",
+      "sha256": "493164db4d86703ed3a5b3398d6ecb25018cbd6c5bfae6a10f60b2b9ccc079b2",
       "stops": 7264,
-      "uncompressedBytes": 27496448,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/portland-5a8f12e7f96e6fbd.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 45608960,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/portland-493164db4d86703e.sqlite.gz",
+      "validThrough": "20270320"
     },
     "portsmouth": {
       "bytes": 3204556,
@@ -889,16 +889,16 @@
       "validThrough": "20270306"
     },
     "providence": {
-      "bytes": 2027441,
+      "bytes": 2027430,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/providence-8e80cf2fab7a9d39.sqlite.gz",
+      "path": "packages/bus/data/providence-c50785d18e57062f.sqlite.gz",
       "refreshThrough": "20270114",
       "routes": 75,
-      "sha256": "8e80cf2fab7a9d398609dd05479f2d20324194839a8277c3908ef27871729624",
+      "sha256": "c50785d18e57062fccbe8130476ec4402c7fd251eb7a497f44065292afaf8441",
       "stops": 3998,
       "uncompressedBytes": 6565888,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/providence-8e80cf2fab7a9d39.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/providence-c50785d18e57062f.sqlite.gz",
+      "validThrough": "20270320"
     },
     "reading": {
       "bytes": 1610900,
@@ -912,154 +912,157 @@
       "validThrough": "20270306"
     },
     "riverside": {
-      "bytes": 2802220,
+      "bytes": 2802205,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/riverside-c02ac793dc71c62d.sqlite.gz",
+      "path": "packages/bus/data/riverside-fc4d857d40d94020.sqlite.gz",
       "refreshThrough": "20270103",
       "routes": 60,
-      "sha256": "c02ac793dc71c62d02cf18c0d921603e2de8d3cbbf29f2997586d75fb7c38266",
+      "sha256": "fc4d857d40d94020a0a37ea4be5b615c8ca5bd1bfdfb55093d390c0036026848",
       "stops": 4279,
       "uncompressedBytes": 9617408,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/riverside-c02ac793dc71c62d.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/riverside-fc4d857d40d94020.sqlite.gz",
       "validThrough": "20270109"
     },
     "sacramento": {
-      "bytes": 1372806,
+      "bytes": 1372586,
       "operatorFeeds": 7,
-      "path": "packages/bus/data/sacramento-7af3cbaf059ab7f7.sqlite.gz",
+      "path": "packages/bus/data/sacramento-ea51acd98833c4fc.sqlite.gz",
       "refreshThrough": "20261230",
       "routes": 138,
-      "sha256": "7af3cbaf059ab7f764091e4e09b3351827330565d407a7b3c14d11f322883cba",
+      "sha256": "ea51acd98833c4fca8e12005b065b685f821c8ae175d4e0c54beca3aeb16deb1",
       "stops": 3668,
       "uncompressedBytes": 4444160,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sacramento-7af3cbaf059ab7f7.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sacramento-ea51acd98833c4fc.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sagamihara": {
-      "bytes": 16686,
+      "bytes": 16678,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/sagamihara-19b06c91530a8ca3.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/sagamihara-3cf5b662fd97f72e.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 11,
-      "sha256": "19b06c91530a8ca3273f7cf293fbdd6b8a228a1e3b195d35369aa9b129cbd427",
+      "sha256": "3cf5b662fd97f72e1d91881c632c08417c7ca21e740d100bb81082fa7291998c",
       "stops": 89,
       "uncompressedBytes": 73728,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sagamihara-19b06c91530a8ca3.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sagamihara-3cf5b662fd97f72e.sqlite.gz",
+      "validThrough": "20270320"
     },
     "saitama": {
-      "bytes": 94247,
+      "bytes": 94164,
       "operatorFeeds": 15,
-      "path": "packages/bus/data/saitama-c5fc9ea5bfefb3d9.sqlite.gz",
+      "path": "packages/bus/data/saitama-5890b291d331033b.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 19,
-      "sha256": "c5fc9ea5bfefb3d9269f18ae8326910ea1ac20d03ca6606fc4cb7e5c26ab0df7",
+      "sha256": "5890b291d331033b1496a42816c170a016a91759d3f14020dc3bc06b9b5f3efd",
       "stops": 706,
       "unavailableOperators": [
         "\u6625\u65e5\u90e8\u5e02\u30b3\u30df\u30e5\u30cb\u30c6\u30a3\u30d0\u30b9"
       ],
       "uncompressedBytes": 266240,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/saitama-c5fc9ea5bfefb3d9.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/saitama-5890b291d331033b.sqlite.gz",
+      "validThrough": "20270320"
     },
     "saltLakeCity": {
-      "bytes": 2285216,
+      "bytes": 2285225,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/saltLakeCity-3499827790f1df6a.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/saltLakeCity-355e6899968be5fe.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 58,
-      "sha256": "3499827790f1df6a68bbfbb9b77be7f7fcdc71aaa74b71bd3aa53178618c0f4a",
+      "sha256": "355e6899968be5fe0e5ad6b3761c76fea766d61cea90d829c137e9d3dc3eea1c",
       "stops": 3848,
       "uncompressedBytes": 7196672,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/saltLakeCity-3499827790f1df6a.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/saltLakeCity-355e6899968be5fe.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sanDiego": {
-      "bytes": 2588053,
+      "bytes": 2588004,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/sanDiego-94c73c27fcfb4321.sqlite.gz",
+      "path": "packages/bus/data/sanDiego-8a36a2dad1e6c1f2.sqlite.gz",
       "refreshThrough": "20270130",
       "routes": 98,
-      "sha256": "94c73c27fcfb4321bef1ea972668dcc4e0b894b31acd6f1f70e8db9872b30621",
+      "sha256": "8a36a2dad1e6c1f2bd07eb3d06e85647f6c5963934fa07979cdb1c1bfb16724d",
       "stops": 4122,
       "unavailableOperators": [
         "North County Transit District"
       ],
       "uncompressedBytes": 8925184,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanDiego-94c73c27fcfb4321.sqlite.gz",
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanDiego-8a36a2dad1e6c1f2.sqlite.gz",
       "validThrough": "20270130"
     },
     "sanFrancisco": {
-      "bytes": 12219779,
+      "bytes": 12219669,
       "operatorFeeds": 7,
-      "path": "packages/bus/data/sanFrancisco-26bfe530976153d2.sqlite.gz",
+      "path": "packages/bus/data/sanFrancisco-7a1234926de3d5fd.sqlite.gz",
       "refreshThrough": "20270109",
       "routes": 292,
-      "sha256": "26bfe530976153d266f78aabc44a2752f0974ce529f1e5d8a76c30d29cc76e60",
+      "sha256": "7a1234926de3d5fdb20e45f5691222c1e9bc16221b6d356935a66266a04932fc",
       "stops": 10451,
       "uncompressedBytes": 46964736,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanFrancisco-26bfe530976153d2.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanFrancisco-7a1234926de3d5fd.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sanJose": {
-      "bytes": 2451340,
+      "bytes": 2453202,
       "operatorFeeds": 1,
-      "path": "packages/bus/data/sanJose-7bce0c5cde2cd04e.sqlite.gz",
+      "path": "packages/bus/data/sanJose-4a5e535af425302e.sqlite.gz",
       "refreshThrough": "20270110",
       "routes": 64,
-      "sha256": "7bce0c5cde2cd04e9212c20627b66e489be3933f3f7a914196f04ccb6cd412f3",
+      "sha256": "4a5e535af425302e73b15f6a7ecb14f718ce2c2143ed8762bee67b4624baa8a6",
       "stops": 3093,
-      "uncompressedBytes": 7360512,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanJose-7bce0c5cde2cd04e.sqlite.gz",
+      "uncompressedBytes": 7380992,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanJose-4a5e535af425302e.sqlite.gz",
       "validThrough": "20270110"
     },
     "sanJuan": {
-      "bytes": 1667382,
+      "bytes": 1666970,
       "operatorFeeds": 11,
-      "path": "packages/bus/data/sanJuan-f0612891a58e97fe.sqlite.gz",
+      "path": "packages/bus/data/sanJuan-3c063e794e876638.sqlite.gz",
       "refreshThrough": "20270115",
       "routes": 77,
-      "sha256": "f0612891a58e97fe3c92dfc555c3437e3514450d6929dfd5c3377fb9467f12fa",
+      "sha256": "3c063e794e876638fcf82e3e7050e753ac9f98dfcb485dbc3b11b4d8aa4849f8",
       "stops": 2481,
-      "uncompressedBytes": 6299648,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanJuan-f0612891a58e97fe.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 6295552,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sanJuan-3c063e794e876638.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sapporo": {
-      "bytes": 1690365,
+      "bytes": 1690931,
       "operatorFeeds": 9,
-      "path": "packages/bus/data/sapporo-2559a64ad71d2ba0.sqlite.gz",
+      "path": "packages/bus/data/sapporo-f67ba16b958add5a.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 212,
-      "sha256": "2559a64ad71d2ba0bb4a9c2f6030e84f021c3517afd89360ceb9a9fe8d04a361",
+      "sha256": "f67ba16b958add5a6f6efbb2c1cc57a1ee75fcf21f04942f159abf160d102de8",
       "stops": 4291,
-      "uncompressedBytes": 5152768,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sapporo-2559a64ad71d2ba0.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 5156864,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sapporo-f67ba16b958add5a.sqlite.gz",
+      "validThrough": "20270320"
     },
     "seattle": {
-      "bytes": 8356173,
-      "operatorFeeds": 5,
-      "path": "packages/bus/data/seattle-011ba3dc87f990cd.sqlite.gz",
+      "bytes": 8343663,
+      "operatorFeeds": 4,
+      "path": "packages/bus/data/seattle-32749a5526b2cf30.sqlite.gz",
       "refreshThrough": "20270314",
-      "routes": 193,
-      "sha256": "011ba3dc87f990cd779859469fbec7dcb6115a2e835afdcf61ea9fec28b34607",
-      "stops": 8562,
-      "uncompressedBytes": 27717632,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/seattle-011ba3dc87f990cd.sqlite.gz",
-      "validThrough": "20270319"
+      "routes": 192,
+      "sha256": "32749a5526b2cf303a316b47a2b325573c46d32ea86d836c6651ad628d297fcf",
+      "stops": 8517,
+      "unavailableOperators": [
+        "Muckleshoot Indian Tribe"
+      ],
+      "uncompressedBytes": 27676672,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/seattle-32749a5526b2cf30.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sendai": {
-      "bytes": 1615441,
+      "bytes": 1615158,
       "operatorFeeds": 5,
-      "path": "packages/bus/data/sendai-b9a88d8000c3b71e.sqlite.gz",
+      "path": "packages/bus/data/sendai-289692317ec33849.sqlite.gz",
       "refreshThrough": "20261230",
       "routes": 354,
-      "sha256": "b9a88d8000c3b71ea217b31244904271f024d0d2893defaa1c8b653a988381ba",
-      "stops": 2404,
-      "uncompressedBytes": 4947968,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sendai-b9a88d8000c3b71e.sqlite.gz",
-      "validThrough": "20270319"
+      "sha256": "289692317ec338495a574262d4b34cb31d3c7e925eea7da5096a9c3ebbb8818d",
+      "stops": 2406,
+      "uncompressedBytes": 4956160,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/sendai-289692317ec33849.sqlite.gz",
+      "validThrough": "20270320"
     },
     "sheffield": {
       "bytes": 6585231,
@@ -1073,16 +1076,16 @@
       "validThrough": "20270306"
     },
     "shizuoka": {
-      "bytes": 65093,
+      "bytes": 65090,
       "operatorFeeds": 6,
-      "path": "packages/bus/data/shizuoka-674f4af5179725b6.sqlite.gz",
+      "path": "packages/bus/data/shizuoka-e9628144430c9b43.sqlite.gz",
       "refreshThrough": "20270319",
       "routes": 19,
-      "sha256": "674f4af5179725b6f51693a7321fd1335eb435493ad25490400252a3b76514d1",
+      "sha256": "e9628144430c9b430d207bae5c51e7305031b073b4121ee16e6db1972c43aae3",
       "stops": 417,
       "uncompressedBytes": 200704,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/shizuoka-674f4af5179725b6.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/shizuoka-e9628144430c9b43.sqlite.gz",
+      "validThrough": "20270320"
     },
     "southampton": {
       "bytes": 2574196,
@@ -1096,16 +1099,16 @@
       "validThrough": "20270306"
     },
     "stLouis": {
-      "bytes": 4559943,
+      "bytes": 4718621,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/stLouis-41c911fa864fef74.sqlite.gz",
+      "path": "packages/bus/data/stLouis-90f4b8a720b85e64.sqlite.gz",
       "refreshThrough": "20270314",
       "routes": 81,
-      "sha256": "41c911fa864fef74840eae1aee3ea6a65321c676638ce513e88f4ab1f12093e8",
+      "sha256": "90f4b8a720b85e64aab322d496f7b4eaa22da6061dda07d1f624a0d459b62d70",
       "stops": 6348,
-      "uncompressedBytes": 16273408,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/stLouis-41c911fa864fef74.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 16896000,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/stLouis-90f4b8a720b85e64.sqlite.gz",
+      "validThrough": "20270320"
     },
     "stokeOnTrent": {
       "bytes": 2240699,
@@ -1130,64 +1133,64 @@
       "validThrough": "20270306"
     },
     "tampa": {
-      "bytes": 4913079,
+      "bytes": 4913069,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/tampa-6fd6e1618bf6bfd9.sqlite.gz",
-      "refreshThrough": "20270319",
+      "path": "packages/bus/data/tampa-5e5cd90e2f8ed583.sqlite.gz",
+      "refreshThrough": "20270320",
       "routes": 77,
-      "sha256": "6fd6e1618bf6bfd9e2163ffdfa6cc199ab9d021dc79ffe0289267a89469c9d1f",
+      "sha256": "5e5cd90e2f8ed583fe9d6dfa77c8a88deda427b90967a0edaebd37bc343162e2",
       "stops": 6804,
       "uncompressedBytes": 16654336,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tampa-6fd6e1618bf6bfd9.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tampa-5e5cd90e2f8ed583.sqlite.gz",
+      "validThrough": "20270320"
     },
     "tokyo": {
-      "bytes": 7638952,
+      "bytes": 7639791,
       "operatorFeeds": 36,
-      "path": "packages/bus/data/tokyo-1dec64c36b31d9e5.sqlite.gz",
+      "path": "packages/bus/data/tokyo-7a87444c77b8a081.sqlite.gz",
       "refreshThrough": "20261228",
       "routes": 295,
-      "sha256": "1dec64c36b31d9e50a934280bad2c5a8f11b2400d8c91ee84fbf51cf562f451f",
+      "sha256": "7a87444c77b8a0818013e7fdbddbb2ff87334738cce5f6b6b0da66270ecdc68d",
       "stops": 6158,
       "uncompressedBytes": 28352512,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tokyo-1dec64c36b31d9e5.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tokyo-7a87444c77b8a081.sqlite.gz",
+      "validThrough": "20270320"
     },
     "tucson": {
-      "bytes": 1232713,
+      "bytes": 1232671,
       "operatorFeeds": 2,
-      "path": "packages/bus/data/tucson-2446f74a25e0e2d4.sqlite.gz",
+      "path": "packages/bus/data/tucson-7d6a2a33b28fb3a2.sqlite.gz",
       "refreshThrough": "20270213",
       "routes": 59,
-      "sha256": "2446f74a25e0e2d404ff39bb3d83f77601f252c26aa829d3ee19147cd2383073",
+      "sha256": "7d6a2a33b28fb3a226d376e6957886782a2f665b9b613b7c37627e806c480a70",
       "stops": 2505,
       "uncompressedBytes": 3637248,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tucson-2446f74a25e0e2d4.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/tucson-7d6a2a33b28fb3a2.sqlite.gz",
+      "validThrough": "20270320"
     },
     "washingtonDC": {
-      "bytes": 22973360,
+      "bytes": 22979853,
       "operatorFeeds": 10,
-      "path": "packages/bus/data/washingtonDC-788ed9535fd23503.sqlite.gz",
+      "path": "packages/bus/data/washingtonDC-eaca70537d82646d.sqlite.gz",
       "refreshThrough": "20270109",
       "routes": 432,
-      "sha256": "788ed9535fd235033617b078fcebb3beb09b7d94848adbbc8284848ccc6de263",
+      "sha256": "eaca70537d82646d694ae3606f028cf46ea97d8cf5ecf0b99a540765fbefbfe4",
       "stops": 19262,
-      "uncompressedBytes": 83492864,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/washingtonDC-788ed9535fd23503.sqlite.gz",
-      "validThrough": "20270319"
+      "uncompressedBytes": 83509248,
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/washingtonDC-eaca70537d82646d.sqlite.gz",
+      "validThrough": "20270320"
     },
     "yokohama": {
-      "bytes": 36073,
+      "bytes": 36050,
       "operatorFeeds": 3,
-      "path": "packages/bus/data/yokohama-9ab89693f59ee937.sqlite.gz",
+      "path": "packages/bus/data/yokohama-fc92f3dc797cc134.sqlite.gz",
       "refreshThrough": "20270228",
       "routes": 13,
-      "sha256": "9ab89693f59ee937c36c9824e7388a515d437a803b5af533c6dfeb2254e2ab91",
+      "sha256": "fc92f3dc797cc1343e9798d40331a780cf870bbab3a4d365c3922454038cd7e0",
       "stops": 85,
       "uncompressedBytes": 135168,
-      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/yokohama-9ab89693f59ee937.sqlite.gz",
-      "validThrough": "20270319"
+      "url": "https://github.com/cat-metro-station/cat-metro-timetables/releases/download/bus-packages-v1/yokohama-fc92f3dc797cc134.sqlite.gz",
+      "validThrough": "20270320"
     },
     "york": {
       "bytes": 2758590,
