@@ -21,9 +21,9 @@
       "validThrough": 20261230
     },
     "naha": {
-      "sha256": "a6c931ca870f912e20e67a4d219a160e28a5d848bbd1f4d84fc4da40132b707b",
-      "sourceDate": "2026-11-27",
-      "validThrough": 20261231
+      "sha256": "7102f1f06904a455167bcf4a519629f5b4e09d543d5abe2022cf97f7e68af84c",
+      "sourceDate": "2026-12-23",
+      "validThrough": 20270131
     },
     "okayama": {
       "sha256": "3712ae74406d1e7175771c670f602abb490aecbcee80f1f460c1bd7b7e6d1c74",
