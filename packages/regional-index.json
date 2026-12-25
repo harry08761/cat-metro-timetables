@@ -11,7 +11,7 @@
       "validThrough": 20270531
     },
     "atlanta": {
-      "sha256": "8bbc72ef9c718cef34b430429432fc0b1ac6aa0293acc9fe2abf89ba397b5645",
+      "sha256": "abea91182a48a17042fb7f4c1b818c669531888a3d11888a9c0ea48392469926",
       "sourceDate": "2026-12-07",
       "validThrough": 20270416
     },
@@ -31,18 +31,18 @@
       "validThrough": 20261212
     },
     "birmingham": {
-      "sha256": "ea32fe42025a4bb0bed73b5ae75b79615e47cf2bbbbb7d302895930813708e2d",
-      "sourceDate": "2026-12-24",
-      "validThrough": 20270924
+      "sha256": "230b7673ee178548e4f05fa93d9f8e5b347c771a12805930fb71218c43fe0540",
+      "sourceDate": "2026-12-25",
+      "validThrough": 20270925
     },
     "blackpool": {
-      "sha256": "c95049b4366649e86cb5458cd0d3408762f3b1bcaf7d71c7a879441817cd585b",
-      "sourceDate": "2026-12-24",
-      "validThrough": 20270924
+      "sha256": "a61bf4af93f9c106e4ebda70578ca37173e2932271122dcd752725b4d3eafb4a",
+      "sourceDate": "2026-12-25",
+      "validThrough": 20270925
     },
     "boston": {
-      "sha256": "c658c1ea92e45e60148d821d67432b49f476f483b99ecae3fd58b984e2c202cb",
-      "sourceDate": "2026-12-22",
+      "sha256": "98666e3a508021b568692e1c2a1bf7728918e9ed0ec5c8faf748f2fb2c832096",
+      "sourceDate": "2026-12-24",
       "validThrough": 20270403
     },
     "bournemouth": {
@@ -126,8 +126,8 @@
       "validThrough": 20270119
     },
     "edinburgh": {
-      "sha256": "3632d35ef003e9d70b78037602af01fbd5b6e878ffa5307698021bb72c275771",
-      "sourceDate": "2026-12-24",
+      "sha256": "68db8032afc82c2deac7e41911d5de592cdc8964ee1a34687101976959144ffc",
+      "sourceDate": "2026-12-25",
       "validThrough": 20271002
     },
     "elPaso": {
@@ -146,9 +146,9 @@
       "validThrough": 20270130
     },
     "glasgow": {
-      "sha256": "3d8028156890d83a122a966e5aa6c7c873f43c64c5979632242d8acac2bfc668",
-      "sourceDate": "2026-12-24",
-      "validThrough": 20270924
+      "sha256": "499ee908abfc0328185859dda885eb1401b9dda2905a03249b0daa0f3969db8b",
+      "sourceDate": "2026-12-25",
+      "validThrough": 20270925
     },
     "honolulu": {
       "sha256": "23120a1df69ab49ed89fea2e55799d4eebb607ab0f36c733057cafaf26bdcbbf",
@@ -226,7 +226,7 @@
       "validThrough": 20270926
     },
     "newark": {
-      "sha256": "f59e22a9ffe90dbc93c78fe165fd2f0824157a9a272c4ada22257055e643992d",
+      "sha256": "9a492485e19d494be7b8df7a3ea3c5f7664f22395854251533742c9a19b66f02",
       "sourceDate": "2026-12-03",
       "validThrough": 20270530
     },
@@ -266,7 +266,7 @@
       "validThrough": 20270119
     },
     "philadelphia": {
-      "sha256": "a1ae0a0fb47b41e066dbd7ce6bc0e544773a8bb588fd6090de5d59c4afed3b1e",
+      "sha256": "d32cfae7445deac099f12e74772083e43c358b67aca759494472031e302c92cb",
       "sourceDate": "2026-12-10",
       "validThrough": 20270220
     },
@@ -286,7 +286,7 @@
       "validThrough": 20270119
     },
     "portland": {
-      "sha256": "e442e539aa81dd8fe92b2f1b42eae10f7714939b9f4dc156842d1d521ce350a9",
+      "sha256": "7598dc76faad6948900bd68efc8080c697e5539a3893f6c3412398cb639025d9",
       "sourceDate": "2026-12-23",
       "validThrough": 20270605
     },
@@ -296,8 +296,8 @@
       "validThrough": 20270119
     },
     "providence": {
-      "sha256": "d1ec3eed3cf97c328db5d534ff6b232fc94282fe8e60fb665fd4912e237e10d7",
-      "sourceDate": "2026-12-22",
+      "sha256": "f5543a3f92bcb3d7d48048033d9e1fd60a83f75c7ee387841d644d7bfa0b2b6c",
+      "sourceDate": "2026-12-24",
       "validThrough": 20270403
     },
     "reading": {
@@ -341,7 +341,7 @@
       "validThrough": 20271231
     },
     "seattle": {
-      "sha256": "6577b44e42112ccd465ee1f00f69f7625a46ecf634c762481940ab8aed2f205c",
+      "sha256": "c82c0d96544bd557108a5a3450e9462fdb4b9c865a8643c2dd69414cde57ee7f",
       "sourceDate": "2026-12-17",
       "validThrough": 20270328
     },
