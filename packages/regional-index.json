@@ -251,8 +251,8 @@
       "validThrough": 20270614
     },
     "oklahomaCity": {
-      "sha256": "f712832bb193e65619ff8a385013a0b0c1ccd5c6f5bf183bdd03729414963daf",
-      "sourceDate": "2026-12-25",
+      "sha256": "2ebcea896f846ebbec24a6b46b02bb666e5c5dfde99c44edd9ed0fbe286c8bd5",
+      "sourceDate": "2026-12-26",
       "validThrough": 20270501
     },
     "orlando": {
@@ -286,7 +286,7 @@
       "validThrough": 20270119
     },
     "portland": {
-      "sha256": "1f19c090478bc636bea712ea7d8e8eaf75c8fb42d3e9ee16167a865e2bc33903",
+      "sha256": "018a64a144932911e1fd1383e1ab722dc19f49279ed31fed570ee8ae105bb0bf",
       "sourceDate": "2026-12-23",
       "validThrough": 20270605
     },
