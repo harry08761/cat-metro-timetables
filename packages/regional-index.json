@@ -31,14 +31,14 @@
       "validThrough": 20261212
     },
     "birmingham": {
-      "sha256": "dc18fdc767ddd951027306879dd952bda01c53ea941fbb79c04274e723a39530",
-      "sourceDate": "2026-12-26",
-      "validThrough": 20270926
+      "sha256": "b24153d2a58e3ae18872bdefd8d4b9b667f8fa6b4150d60af1c72647d24da042",
+      "sourceDate": "2026-12-28",
+      "validThrough": 20270928
     },
     "blackpool": {
-      "sha256": "cf51f499431a4f42c87e2002ad9b24484654c7b30528ad8c225439cfe050a984",
-      "sourceDate": "2026-12-26",
-      "validThrough": 20270926
+      "sha256": "28fb46912e99c26d41adf63b403a65068de0637058b098d584f1c5056000149d",
+      "sourceDate": "2026-12-28",
+      "validThrough": 20270928
     },
     "boston": {
       "sha256": "2e0d5b56bcb87dabb73fdbbaca8145383ee4214fea70b81d5610bbb36aba0c4f",
@@ -126,8 +126,8 @@
       "validThrough": 20270119
     },
     "edinburgh": {
-      "sha256": "107c9cfa6d7d91447ce0792a342843d59b51ba9e1757e7361198d7f480a8e122",
-      "sourceDate": "2026-12-26",
+      "sha256": "225890bdbb58e0491fdaa1c5df20974cc6280a33c99bfeee309305daff4778dd",
+      "sourceDate": "2026-12-28",
       "validThrough": 20271002
     },
     "elPaso": {
@@ -146,9 +146,9 @@
       "validThrough": 20270130
     },
     "glasgow": {
-      "sha256": "b7bd4e72cf72cec6a8e7aed980514c977e66a6198d3c11f49a7390a68f46690d",
-      "sourceDate": "2026-12-26",
-      "validThrough": 20270926
+      "sha256": "fcb3fdc2ec273cc09c73d965cc9c70a2e229bc3ce7a7d67193540045efda58d7",
+      "sourceDate": "2026-12-28",
+      "validThrough": 20270928
     },
     "honolulu": {
       "sha256": "23120a1df69ab49ed89fea2e55799d4eebb607ab0f36c733057cafaf26bdcbbf",
@@ -251,8 +251,8 @@
       "validThrough": 20270614
     },
     "oklahomaCity": {
-      "sha256": "2ebcea896f846ebbec24a6b46b02bb666e5c5dfde99c44edd9ed0fbe286c8bd5",
-      "sourceDate": "2026-12-26",
+      "sha256": "9a47d456768de8dc81c7be8be98cb61799a097640cdccaf20732692991fe7b0d",
+      "sourceDate": "2026-12-27",
       "validThrough": 20270501
     },
     "orlando": {
@@ -341,7 +341,7 @@
       "validThrough": 20271231
     },
     "seattle": {
-      "sha256": "c82c0d96544bd557108a5a3450e9462fdb4b9c865a8643c2dd69414cde57ee7f",
+      "sha256": "e877b79335588ad0032273f42d0baff5df244a611af5dcd5e89ef208644f4598",
       "sourceDate": "2026-12-17",
       "validThrough": 20270328
     },
